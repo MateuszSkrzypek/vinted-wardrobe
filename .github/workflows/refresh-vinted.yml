@@ -1,0 +1,54 @@
+name: Refresh Vinted data
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: vinted-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch current Vinted listings
+        env:
+          VINTED_CURL: ${{ secrets.VINTED_CURL }}
+        run: node scripts/refresh-vinted.mjs --output public/data/vinted-items.json --meta-output public/data/vinted-meta.json
+
+      - name: Commit refreshed public data
+        run: |
+          if git diff --quiet -- public/data; then
+            echo "No listing changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/vinted-items.json public/data/vinted-meta.json
+          git commit -m "chore: refresh Vinted listings"
+          git push
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy refreshed page
+        id: deployment
+        uses: actions/deploy-pages@v4
