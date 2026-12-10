@@ -32,7 +32,20 @@
         <h2>Brak pasujących ogłoszeń</h2>
         <p>Zmień wyszukiwaną frazę lub odśwież dane przez GitHub Actions.</p>
       </section>
+
+      <footer class="site-footer">
+        <button id="analytics-settings" class="analytics-settings" type="button">Ustawienia analityki</button>
+      </footer>
     </main>
+
+    <aside id="analytics-consent" class="analytics-consent" aria-labelledby="analytics-title" hidden>
+      <h2 id="analytics-title">Pomóż ulepszać wyszukiwarkę</h2>
+      <p>Po zgodzie Google Analytics zapisze liczbę odsłon oraz wpisywane frazy wyszukiwania. Nie wpisuj danych osobowych.</p>
+      <div class="analytics-actions">
+        <button id="analytics-accept" class="analytics-accept" type="button">Zgadzam się</button>
+        <button id="analytics-decline" class="analytics-decline" type="button">Nie zgadzam się</button>
+      </div>
+    </aside>
 
     <template id="card-template">
       <article class="listing-card">

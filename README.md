@@ -37,6 +37,18 @@ Możesz nadal korzystać z workflow `Refresh Vinted data`, jeśli ustawisz sekre
 - Dane ogłoszeń opublikowane przez GitHub Pages są publiczne. Jeśli cała lista ma być prywatna, GitHub Pages nie jest właściwym hostingiem — potrzebne będzie logowanie albo inny prywatny hosting.
 - Ciasteczka Vinted wygasają. Gdy skrypt zwróci „401”, skopiuj świeży cURL i zastąp lokalny plik `private/vinted-curl.txt` (lub sekret „VINTED_CURL” w wariancie GitHub Actions).
 
+## Analityka strony
+
+Strona używa Google Analytics 4 (Measurement ID: `G-6XQWS7BPEF`) dopiero po zgodzie odwiedzającego. Po zgodzie zbierane są odsłony oraz zdarzenia `search` z frazą wyszukiwania i liczbą wyników. Fraza jest wysyłana po 800 ms przerwy w pisaniu i ma maksymalnie 80 znaków.
+
+W Google Analytics:
+
+- liczbę odwiedzin znajdziesz w raportach dotyczących odsłon i użytkowników;
+- liczbę wyszukań sprawdzisz w **Raporty → Zaangażowanie → Zdarzenia → search**;
+- najczęstsze frazy zobaczysz w **Eksploruj → Dowolna forma**, dodając wymiar **Search term** i wartość **Event count**.
+
+Odwiedzający mogą odmówić analityki lub zmienić decyzję przez przycisk **Ustawienia analityki** w stopce.
+
 ## Lokalne sprawdzenie interfejsu
 
 Do obejrzenia gotowego widoku otwórz „public/index.html” przez lokalny serwer statyczny. Przed pierwszym odświeżeniem strona pokaże stan pusty; po workflow pobierze JSON automatycznie.

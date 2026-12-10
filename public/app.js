@@ -1,3 +1,5 @@
+import { initialiseAnalyticsConsent, trackSearch } from './analytics.js';
+
 const grid = document.querySelector('#grid');
 const empty = document.querySelector('#empty');
 const search = document.querySelector('#search');
@@ -8,6 +10,8 @@ const loadMore = document.querySelector('#load-more');
 let listings = [];
 let metadata = { updated_at: null, items_count: 0 };
 let visibleCount = 48;
+let searchTimer;
+let lastTrackedSearch = '';
 const pageSize = 48;
 
 const normalized = (value) => String(value ?? '').toLocaleLowerCase('pl-PL').trim();
@@ -59,6 +63,22 @@ function render() {
     : listings.length + ' dostępnych ogłoszeń · wyświetlono ' + visibleListings.length + (updated ? ' · aktualizacja ' + updated : '');
 }
 
+function queueSearchTracking() {
+  window.clearTimeout(searchTimer);
+  const query = normalized(search.value);
+  if (!query) {
+    lastTrackedSearch = '';
+    return;
+  }
+  if (query.length < 2 || query === lastTrackedSearch || listings.length === 0) return;
+
+  searchTimer = window.setTimeout(() => {
+    const resultCount = listings.filter((item) => normalized(item.item_name).includes(query)).length;
+    trackSearch(query, resultCount);
+    lastTrackedSearch = query;
+  }, 800);
+}
+
 async function loadListings() {
   try {
     const [itemsResponse, metaResponse] = await Promise.all([
@@ -89,9 +109,11 @@ async function loadListings() {
 search.addEventListener('input', () => {
   visibleCount = pageSize;
   render();
+  queueSearchTracking();
 });
 loadMore.addEventListener('click', () => {
   visibleCount += pageSize;
   render();
 });
+initialiseAnalyticsConsent();
 loadListings();
