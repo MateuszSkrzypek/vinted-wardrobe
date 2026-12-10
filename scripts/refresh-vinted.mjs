@@ -107,9 +107,12 @@ const records = [];
 const seen = new Set();
 for (let page = 1; ; page += 1) {
   const listings = getListings(await fetchJson(pageUrl(page)));
-  console.log('Page ' + page + ': ' + listings.length + ' listings');
-  if (listings.length === 0) break;
+  if (listings.length === 0) {
+    console.log('Page ' + page + ': no listings');
+    break;
+  }
 
+  const recordsBeforePage = records.length;
   for (const item of listings) {
     const url = item.url ?? (item.id == null ? null : 'https://www.vinted.pl/items/' + item.id);
     const uniqueKey = url ?? String(item.id ?? (page + '/' + records.length));
@@ -121,6 +124,13 @@ for (let page = 1; ; page += 1) {
       url,
       image_url: imageFor(item),
     });
+  }
+
+  const newRecords = records.length - recordsBeforePage;
+  console.log('Page ' + page + ': ' + listings.length + ' listings, ' + newRecords + ' new');
+  if (newRecords === 0) {
+    console.log('Page ' + page + ' repeats previously collected listings; stopping.');
+    break;
   }
 
   const delay = Math.floor(Math.random() * 10) + 1;
