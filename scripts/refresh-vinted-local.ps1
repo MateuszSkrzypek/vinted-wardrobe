@@ -1,12 +1,15 @@
 [CmdletBinding()]
 param(
-    [string]$CurlFile = (Join-Path $PSScriptRoot '..\private\vinted-curl.txt')
+    [string]$CurlFile
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+if ([string]::IsNullOrWhiteSpace($CurlFile)) {
+    $CurlFile = Join-Path $repoRoot 'private\vinted-curl.txt'
+}
 $curlPath = if ([System.IO.Path]::IsPathRooted($CurlFile)) {
     $CurlFile
 }
