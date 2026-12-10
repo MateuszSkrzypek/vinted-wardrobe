@@ -103,6 +103,20 @@ function imageFor(item) {
   return mainPhoto?.url ?? mainPhoto?.full_size_url ?? null;
 }
 
+function isActive(item) {
+  return !(
+    item.is_closed === true
+    || item.is_hidden === true
+    || item.is_draft === true
+    || item.is_processing === true
+    || item.is_reserved === true
+    || item.is_deleted === true
+    || item.is_available === false
+    || item.is_visible === false
+    || item.transaction_permitted === false
+  );
+}
+
 const records = [];
 const seen = new Set();
 for (let page = 1; ; page += 1) {
@@ -113,22 +127,28 @@ for (let page = 1; ; page += 1) {
   }
 
   const recordsBeforePage = records.length;
+  const seenBeforePage = seen.size;
   for (const item of listings) {
     const url = item.url ?? (item.id == null ? null : 'https://www.vinted.pl/items/' + item.id);
     const uniqueKey = url ?? String(item.id ?? (page + '/' + records.length));
     if (seen.has(uniqueKey)) continue;
     seen.add(uniqueKey);
+
+    if (!isActive(item)) continue;
+
     records.push({
       item_name: item.title ?? item.item_name ?? null,
       price: priceFor(item),
       url,
       image_url: imageFor(item),
+      is_active: true,
     });
   }
 
   const newRecords = records.length - recordsBeforePage;
-  console.log('Page ' + page + ': ' + listings.length + ' listings, ' + newRecords + ' new');
-  if (newRecords === 0) {
+  const newListings = seen.size - seenBeforePage;
+  console.log('Page ' + page + ': ' + listings.length + ' listings, ' + newRecords + ' new active');
+  if (newListings === 0) {
     console.log('Page ' + page + ' repeats previously collected listings; stopping.');
     break;
   }
