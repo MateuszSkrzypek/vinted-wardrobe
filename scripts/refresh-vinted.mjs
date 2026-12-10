@@ -11,6 +11,7 @@ const outputFile = optionValue('--output') ?? 'public/data/vinted-items.json';
 const metaOutputFile = optionValue('--meta-output') ?? 'public/data/vinted-meta.json';
 const localCurlFile = optionValue('--curl-file');
 const rawCurl = process.env.VINTED_CURL ?? (localCurlFile ? await readFile(localCurlFile, 'utf8') : null);
+const credentialsLocation = process.env.VINTED_CURL ? 'sekret VINTED_CURL' : 'lokalny plik cURL';
 
 if (!rawCurl) {
   throw new Error('Ustaw sekret VINTED_CURL albo podaj lokalny plik przez --curl-file.');
@@ -23,7 +24,7 @@ const matchValue = (pattern) => {
 const sourceUrl = matchValue(/--url\s+(?:'([^']*)'|"([^"]*)")/s)
   ?? matchValue(/curl(?:\.exe)?\s+(?:'([^']*)'|"([^"]*)")/s);
 if (!sourceUrl?.startsWith('https://')) {
-  throw new Error('W VINTED_CURL nie znaleziono adresu HTTPS.');
+  throw new Error('W źródle cURL nie znaleziono adresu HTTPS.');
 }
 
 const headers = {};
@@ -43,7 +44,7 @@ const cookie = rawCookie
   .split(/;\s*/)
   .filter((entry) => acceptedCookieNames.has(entry.slice(0, entry.indexOf('=')).trim()))
   .join('; ');
-if (!cookie) throw new Error('W VINTED_CURL nie znaleziono użytecznych ciasteczek uwierzytelniających.');
+if (!cookie) throw new Error('W źródle cURL nie znaleziono użytecznych ciasteczek uwierzytelniających.');
 headers.Cookie = cookie;
 
 const perPage = 96;
@@ -64,7 +65,12 @@ function fetchJson(url) {
       response.on('data', (chunk) => { body += chunk; });
       response.on('end', () => {
         if (response.statusCode < 200 || response.statusCode >= 300) {
-          reject(new Error('Vinted zwrócił HTTP ' + response.statusCode + '. Odśwież sekret VINTED_CURL.'));
+          const hint = response.statusCode === 401
+            ? ' Odśwież ' + credentialsLocation + '.'
+            : response.statusCode === 403
+              ? ' Dostęp anonimowy jest zablokowany; użyj aktualnego cURL z własnej sesji Vinted.'
+              : '';
+          reject(new Error('Vinted zwrócił HTTP ' + response.statusCode + '.' + hint));
           return;
         }
         try { resolveJson(JSON.parse(body)); }
