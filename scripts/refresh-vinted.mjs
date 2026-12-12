@@ -57,7 +57,7 @@ function pageUrl(page) {
   return url;
 }
 
-function fetchJson(url) {
+function fetchJsonOnce(url) {
   return new Promise((resolveJson, reject) => {
     const request = https.get(url, { headers }, (response) => {
       let body = '';
@@ -70,7 +70,9 @@ function fetchJson(url) {
             : response.statusCode === 403
               ? ' Dostęp anonimowy jest zablokowany; użyj aktualnego cURL z własnej sesji Vinted.'
               : '';
-          reject(new Error('Vinted zwrócił HTTP ' + response.statusCode + '.' + hint));
+          const error = new Error('Vinted zwrócił HTTP ' + response.statusCode + '.' + hint);
+          error.statusCode = response.statusCode;
+          reject(error);
           return;
         }
         try { resolveJson(JSON.parse(body)); }
@@ -80,6 +82,22 @@ function fetchJson(url) {
     request.setTimeout(30_000, () => request.destroy(new Error('Zapytanie do Vinted przekroczyło 30 sekund.')));
     request.on('error', reject);
   });
+}
+
+async function fetchJson(url) {
+  const maxAttempts = 3;
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    try {
+      return await fetchJsonOnce(url);
+    } catch (error) {
+      const retryableStatus = error.statusCode == null || error.statusCode === 429 || error.statusCode >= 500;
+      if (!retryableStatus || attempt === maxAttempts) throw error;
+
+      const retryDelay = Math.floor(Math.random() * 10) + 1;
+      console.warn('Request failed (' + error.message + '). Retrying in ' + retryDelay + ' seconds (' + attempt + '/' + maxAttempts + ')…');
+      await sleep(retryDelay * 1_000);
+    }
+  }
 }
 
 function getListings(payload) {

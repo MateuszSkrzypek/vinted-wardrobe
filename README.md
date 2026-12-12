@@ -23,7 +23,7 @@ Możesz nadal korzystać z workflow `Refresh Vinted data`, jeśli ustawisz sekre
 
 ## Jak to działa
 
-- „scripts/refresh-vinted.mjs” czyta lokalny plik cURL albo sekret „VINTED_CURL”, pobiera kolejne strony po 96 elementów i czeka losowo 1–10 sekund między zapytaniami.
+- „scripts/refresh-vinted.mjs” czyta lokalny plik cURL albo sekret „VINTED_CURL”, pobiera kolejne strony po 96 elementów i czeka losowo 1–10 sekund między zapytaniami. Przejściowe błędy sieciowe oraz odpowiedzi 429/5xx ponawia maksymalnie trzykrotnie.
 - „scripts/refresh-vinted-local.ps1” uruchamia pobieranie, commit i push danych. `refresh-vinted-local.cmd` umożliwia uruchomienie go dwuklikiem.
 - Skrypt zapisuje wyłącznie aktywne oferty: odrzuca wpisy oznaczone przez API jako zamknięte, ukryte, szkice, przetwarzane, zarezerwowane lub niedostępne do transakcji. W publicznym JSON-ie zapisuje „item_name”, „price”, „url”, „image_url” głównego zdjęcia oraz „is_active”.
 - Po pustej stronie wyników kończy pracę, commituję zmienione dane i uruchamia wdrożenie GitHub Pages.
