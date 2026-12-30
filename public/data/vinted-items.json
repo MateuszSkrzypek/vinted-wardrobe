@@ -1,5 +1,551 @@
 [
   {
+    "item_name": "Eevee #51 Pokemon Jungle",
+    "price": "25.0 PLN",
+    "url": "https://www.vinted.pl/items/11378554354-eevee-51-pokemon-jungle",
+    "image_url": "https://images1.vinted.net/t/05_01a14_6JCP3mtiRTZRk2UpnqsT3nAT/f800/78429f4a.jpeg?s=d76c72efaab355a8f1d247fc7648e1455900112b",
+    "is_active": true
+  },
+  {
+    "item_name": "Gothorita #56 Pokemon Dragons Exalted",
+    "price": "12.0 PLN",
+    "url": "https://www.vinted.pl/items/11378529070-gothorita-56-pokemon-dragons-exalted",
+    "image_url": "https://images1.vinted.net/t/03_008bb_V51JX12PYKmuGhTTY1Q3h2WH/f800/566df0e0.jpeg?s=c4a49eb4e27a0df8e70c66765057944f0741dbd2",
+    "is_active": true
+  },
+  {
+    "item_name": "Gothorita #71 Pokemon Legendary Treasures",
+    "price": "10.0 PLN",
+    "url": "https://www.vinted.pl/items/11378526812-gothorita-71-pokemon-legendary-treasures",
+    "image_url": "https://images1.vinted.net/t/06_00ab6_UpnEhSQrfaAx5bp1JggzSU7p/f800/a7b76c32.jpeg?s=09e05b8fb80d6643a2785209bb41dcb1f172fe92",
+    "is_active": true
+  },
+  {
+    "item_name": "Gothita #32 Pokemon Fates Collide",
+    "price": "10.0 PLN",
+    "url": "https://www.vinted.pl/items/11378524261-gothita-32-pokemon-fates-collide",
+    "image_url": "https://images1.vinted.net/t/04_003ba_rc466tCbpon4KqGPveZYN1ZZ/f800/eb052d31.jpeg?s=5a396bb8a726f0e0527492f05b84e784ed34ada3",
+    "is_active": true
+  },
+  {
+    "item_name": "Seel #78 Pokemon Fire Red & Leaf Green",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11378458085-seel-78-pokemon-fire-red-leaf-green",
+    "image_url": "https://images1.vinted.net/t/01_007f4_i1R9FNBDjapWAPHUc8g5C82y/f800/0f32fbec.jpeg?s=f4f28425ee909de554700e50ef3be1e5bc5d59a5",
+    "is_active": true
+  },
+  {
+    "item_name": "Cinderace [Reverse Holo] #28 Pokemon Mega Evolution",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11378421202-cinderace-reverse-holo-28-pokemon-mega-evolution",
+    "image_url": "https://images1.vinted.net/t/03_00b49_YZ4PuUeWf3asA1Agn5kgwZPT/f800/39c1b9c4.jpeg?s=62e8bd5c65903c80f31c6bacc65b6e4bbb72c566",
+    "is_active": true
+  },
+  {
+    "item_name": "Snorlax V #66 Pokemon Japanese Shield",
+    "price": "95.0 PLN",
+    "url": "https://www.vinted.pl/items/11378388084-snorlax-v-66-pokemon-japanese-shield",
+    "image_url": "https://images1.vinted.net/t/02_01384_9kpFcAc5St5yTaXMuDRD1i9C/f800/0047715a.jpeg?s=5374a899cd05ced4a7d5bf694211e37d1f9cd13b",
+    "is_active": true
+  },
+  {
+    "item_name": "Snorlax ex #94 Pokemon Japanese Starter Deck Generations",
+    "price": "20.0 PLN",
+    "url": "https://www.vinted.pl/items/11378385594-snorlax-ex-94-pokemon-japanese-starter-deck-generations",
+    "image_url": "https://images1.vinted.net/t/02_011b8_RsvKDYfWHEZHRtLoHzKUykAr/f800/a39fd93b.jpeg?s=32d26c89a726f788fa14210e96aeabf3758dad01",
+    "is_active": true
+  },
+  {
+    "item_name": "Snorlax V #45 Pokemon Japanese Shield",
+    "price": "58.0 PLN",
+    "url": "https://www.vinted.pl/items/11378382641-snorlax-v-45-pokemon-japanese-shield",
+    "image_url": "https://images1.vinted.net/t/05_000c9_2NoViN4XPHnpv9Bd9kgAeBvz/f800/5c11a0db.jpeg?s=7f6fb271f8a3ff4ac11163f489c024484c8175d8",
+    "is_active": true
+  },
+  {
+    "item_name": "Snorlax #109 Pokemon Crown Zenith",
+    "price": "32.0 PLN",
+    "url": "https://www.vinted.pl/items/11378380395-snorlax-109-pokemon-crown-zenith",
+    "image_url": "https://images1.vinted.net/t/03_025f8_Bcr2Tq5tCCcvjXw2Nekaad1y/f800/40f3b397.jpeg?s=2a2e7b4eeac595a6d7f3d6a8bb9c24f6861bcb97",
+    "is_active": true
+  },
+  {
+    "item_name": "Uxie #78 Pokemon Surging Sparks",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11378334635-uxie-78-pokemon-surging-sparks",
+    "image_url": "https://images1.vinted.net/t/04_010e7_ZEivpmrM4ZKhXCdRGy2dDNpQ/f800/49e0b368.jpeg?s=a6f03d32d315c5d28b66cdfe37d46ad3ec9c067f",
+    "is_active": true
+  },
+  {
+    "item_name": "Barboach #54 Pokemon Deoxys",
+    "price": "9.0 PLN",
+    "url": "https://www.vinted.pl/items/11378316557-barboach-54-pokemon-deoxys",
+    "image_url": "https://images1.vinted.net/t/05_012b7_EbsA4otCoW4LPXBe3E4mA3Aa/f800/a1e14c4a.jpeg?s=1f4f7dd904b0f27aa1f5d7b547d00ae8ec02c7a3",
+    "is_active": true
+  },
+  {
+    "item_name": "Piplup [Reverse Holo] #27 Pokemon Phantasmal Flames",
+    "price": "9.0 PLN",
+    "url": "https://www.vinted.pl/items/11378301871-piplup-reverse-holo-27-pokemon-phantasmal-flames",
+    "image_url": "https://images1.vinted.net/t/06_000f8_wGi7ajskMevQNHQNEjEjbttY/f800/f6a42142.jpeg?s=63544875d3983051a9557c49f9c5bf90388353f6",
+    "is_active": true
+  },
+  {
+    "item_name": "Glaceon [Cosmo Holo] #171 Pokemon Promo",
+    "price": "25.0 PLN",
+    "url": "https://www.vinted.pl/items/11378299603-glaceon-cosmo-holo-171-pokemon-promo",
+    "image_url": "https://images1.vinted.net/t/04_00460_XpC3PRzoq7piV4F9gXKUqiiD/f800/ade44bbf.jpeg?s=2e2c453962a427bed4fe2026f3a83d6a8703d0b5",
+    "is_active": true
+  },
+  {
+    "item_name": "Glaceon VMAX #25 Pokemon Japanese Eevee Heroes",
+    "price": "36.0 PLN",
+    "url": "https://www.vinted.pl/items/11378297177-glaceon-vmax-25-pokemon-japanese-eevee-heroes",
+    "image_url": "https://images1.vinted.net/t/04_0014b_VBnyMYuG9JStPdfm7cSWV1ek/f800/e223f9f6.jpeg?s=19f592cc29bb882d62c31bd966b719d77e110985",
+    "is_active": true
+  },
+  {
+    "item_name": "Glaceon #54 Pokemon Twilight Masquerade",
+    "price": "12.0 PLN",
+    "url": "https://www.vinted.pl/items/11378294615-glaceon-54-pokemon-twilight-masquerade",
+    "image_url": "https://images1.vinted.net/t/06_0119d_VdSUECQnCseqjYGXjZLsUBXc/f800/6d2b2445.jpeg?s=b0e104d86a97a2db00f2459d312eeb53408f9f61",
+    "is_active": true
+  },
+  {
+    "item_name": "Glaceon [Reverse] #25 Pokemon Prismatic Evolutions",
+    "price": "14.0 PLN",
+    "url": "https://www.vinted.pl/items/11378291889-glaceon-reverse-25-pokemon-prismatic-evolutions",
+    "image_url": "https://images1.vinted.net/t/06_01c13_p44VA1VDgo6FeZh1z5BaEJqU/f800/0fa4184d.jpeg?s=ec472106447b325a2a7f3309c5eed289f1f2d13d",
+    "is_active": true
+  },
+  {
+    "item_name": "Pokémon Sprigatito - Plastikowa moneta",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11378248505-pokemon-sprigatito-plastikowa-moneta",
+    "image_url": "https://images1.vinted.net/t/03_01ac3_pnpr5uGdAwkjaqPcdWWByWie/f800/e5d406b8.jpeg?s=fe1ce9eb4155ddc85686b9666bafad412a5a29bd",
+    "is_active": true
+  },
+  {
+    "item_name": "Sprigatito [Reverse Holo] #16 Pokemon Journey Together",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11378244418-sprigatito-reverse-holo-16-pokemon-journey-together",
+    "image_url": "https://images1.vinted.net/t/04_004a2_BBxJ5CjXjnEdAGGqsTjHaNmx/f800/616630e9.jpeg?s=6a9a7c4269e921a3b1d76fc7017e67ae49043d1c",
+    "is_active": true
+  },
+  {
+    "item_name": "Floragato [Reverse Holo] #17 Pokemon Journey Together",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11378242131-floragato-reverse-holo-17-pokemon-journey-together",
+    "image_url": "https://images1.vinted.net/t/05_00a60_yJrw3eSbLGn5EUvADZ2dxBB6/f800/6195c450.jpeg?s=658b50efd8ea98fb81cc6717b8ef9a5cb1a5a9b4",
+    "is_active": true
+  },
+  {
+    "item_name": "Floragato #14 Pokemon Paldea Evolved",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11378239682-floragato-14-pokemon-paldea-evolved",
+    "image_url": "https://images1.vinted.net/t/04_00d3f_m1YVmh2TkTh9M8HnejXL6RVM/f800/f15a056e.jpeg?s=b41b035b287794e0fae625a817803e4c6bf56c6f",
+    "is_active": true
+  },
+  {
+    "item_name": "Sprigatito [Reverse Holo] #12 Pokemon Paldea Evolved",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11378237334-sprigatito-reverse-holo-12-pokemon-paldea-evolved",
+    "image_url": "https://images1.vinted.net/t/04_021e8_p8RhGXpNGdpPHkSyFEtuVQpT/f800/2da0cad8.jpeg?s=2ca0daa4208d218f61b6e3a0fd36434adc6814e3",
+    "is_active": true
+  },
+  {
+    "item_name": "Sprigatito #13 Pokemon Scarlet & Violet",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11378234884-sprigatito-13-pokemon-scarlet-violet",
+    "image_url": "https://images1.vinted.net/t/05_01de6_eUEakhU6x56MvHt1VctPqxUR/f800/27fab57b.jpeg?s=b067e123a02ddb0bed87fdfdb03413aaaa66c2a3",
+    "is_active": true
+  },
+  {
+    "item_name": "Floragato #14 Pokemon Scarlet & Violet",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11378232335-floragato-14-pokemon-scarlet-violet",
+    "image_url": "https://images1.vinted.net/t/06_015fd_gqwM3D95P7tY3XSNQaAxSGjn/f800/c2b8da00.jpeg?s=9b4f85d8c97c7195b3dc4a4bc55f302ae8bc23b0",
+    "is_active": true
+  },
+  {
+    "item_name": "Tentacruel [Reverse Holo] #73 Pokemon Scarlet & Violet 151",
+    "price": "12.0 PLN",
+    "url": "https://www.vinted.pl/items/11378180851-tentacruel-reverse-holo-73-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/05_02368_maSqGxL8ucQt6h6Zt3ki4sHW/f800/2bf8b0bb.jpeg?s=7eb2e92ad042a1893c53b78ba8ecf4e8034c3561",
+    "is_active": true
+  },
+  {
+    "item_name": "Maushold #158 Pokemon Surging Sparks",
+    "price": "10.0 PLN",
+    "url": "https://www.vinted.pl/items/11378177749-maushold-158-pokemon-surging-sparks",
+    "image_url": "https://images1.vinted.net/t/05_0009d_PqQFiseUu9vX39eHGKv2Ad97/f800/5bcd3450.jpeg?s=18d2e39c452b3b92468ad1f7bc6681de765d522e",
+    "is_active": true
+  },
+  {
+    "item_name": "Snom #52 Pokemon Ascended Heroes",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11378172510-snom-52-pokemon-ascended-heroes",
+    "image_url": "https://images1.vinted.net/t/02_0209b_Zj7MtT5vpRG3pBK8pY1WuhV1/f800/8efd8432.jpeg?s=dd676da4c3807da12c756bead2cbd53251d5fc68",
+    "is_active": true
+  },
+  {
+    "item_name": "Marnie's Impidimp [Reverse Holo] #134 Pokemon Destined Rivals",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11378169793-marnies-impidimp-reverse-holo-134-pokemon-destined-rivals",
+    "image_url": "https://images1.vinted.net/t/01_01ecb_x5jUcDWwqFskXNX3q6JRngnE/f800/639c3ba2.jpeg?s=0961e3cdaf619d7372aeb3767a4f32dfc8d145f1",
+    "is_active": true
+  },
+  {
+    "item_name": "Tentacool #72 Pokemon Scarlet & Violet 151",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11378167188-tentacool-72-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/01_01528_YkuDBxmRTavKGTdGNmmjvGDe/f800/172c2a8b.jpeg?s=364b160f0a3799c6d3558c6934f00d0a430bfe71",
+    "is_active": true
+  },
+  {
+    "item_name": "Tentacool #23 Pokemon Guardians Rising",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11378164756-tentacool-23-pokemon-guardians-rising",
+    "image_url": "https://images1.vinted.net/t/06_025d9_9v8AVsz3ghuWmBkS1355Y7iS/f800/f55be692.jpeg?s=5c51ffc51fb00b4478790e10e5d61546dd43f9a6",
+    "is_active": true
+  },
+  {
+    "item_name": "Natu #25 Pokemon Paldean Fates",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11378084750-natu-25-pokemon-paldean-fates",
+    "image_url": "https://images1.vinted.net/t/05_020af_ZTaMLwFkZFb6tqPp8MwecnNu/f800/083a67ae.jpeg?s=e8cbcf4981d922cfa00e18cd6c00abffdd41af4c",
+    "is_active": true
+  },
+  {
+    "item_name": "Piloswine [Reverse Holo] #24 Pokemon Phantasmal Flames",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11378081030-piloswine-reverse-holo-24-pokemon-phantasmal-flames",
+    "image_url": "https://images1.vinted.net/t/04_02022_Lnf8ZK7ihvCEwZsF5cDHNNtv/f800/4957474b.jpeg?s=43927b5723be71d35a070ffe0a5851cd3d1cb2ab",
+    "is_active": true
+  },
+  {
+    "item_name": "Piloswine #24 Pokemon Phantasmal Flames",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11378078430-piloswine-24-pokemon-phantasmal-flames",
+    "image_url": "https://images1.vinted.net/t/05_01a35_g3ztP76dtFQreSy44BkVPB8p/f800/48b7c657.jpeg?s=0cace895187ae3e47e546fd8e5356645ad313493",
+    "is_active": true
+  },
+  {
+    "item_name": "Piloswine #32 Pokemon Astral Radiance",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11378075211-piloswine-32-pokemon-astral-radiance",
+    "image_url": "https://images1.vinted.net/t/06_00f8e_RvkjSXGsxGBQGrHvtpavWW4i/f800/35da83c6.jpeg?s=1054fd7953a3c440869f71905900f46f8acf9c86",
+    "is_active": true
+  },
+  {
+    "item_name": "Piloswine [Reverse Holo] #78 Pokemon Journey Together",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11378072285-piloswine-reverse-holo-78-pokemon-journey-together",
+    "image_url": "https://images1.vinted.net/t/06_01647_2rioe52VwMbJ7znAtykLGge3/f800/f4c82c72.jpeg?s=5d538579a8a1b08297abd1adae0330c924c29e82",
+    "is_active": true
+  },
+  {
+    "item_name": "Piloswine #78 Pokemon Journey Together",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11378069640-piloswine-78-pokemon-journey-together",
+    "image_url": "https://images1.vinted.net/t/01_01783_Cxdap2emtSRDxvnwVf81YH6T/f800/2c739b22.jpeg?s=9c6def35f80725401427a7295c59fa0a512228a6",
+    "is_active": true
+  },
+  {
+    "item_name": "Snom #45 Pokemon Temporal Forces",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11378015370-snom-45-pokemon-temporal-forces",
+    "image_url": "https://images1.vinted.net/t/01_0130e_YQHQ7T3sAkdJ8qmvMfbFRSyN/f800/045d2b4b.jpeg?s=9438bb3e8f0d7886e5b0bfa35e369bba24c5bba4",
+    "is_active": true
+  },
+  {
+    "item_name": "Lapras ex #22 Pokemon Perfect Order",
+    "price": "16.0 PLN",
+    "url": "https://www.vinted.pl/items/11378012210-lapras-ex-22-pokemon-perfect-order",
+    "image_url": "https://images1.vinted.net/t/04_013e1_jSDG1psV6BegFewi42VZ7jag/f800/d38fea8c.jpeg?s=6f8275f0f04787c37788d6918d42d64d2dc0d7be",
+    "is_active": true
+  },
+  {
+    "item_name": "Leafeon [Reverse Holo] #11 Pokemon Twilight Masquerade",
+    "price": "14.0 PLN",
+    "url": "https://www.vinted.pl/items/11378009512-leafeon-reverse-holo-11-pokemon-twilight-masquerade",
+    "image_url": "https://images1.vinted.net/t/05_010f0_BKA6L6A2LYKFZmfQkGEzUsWF/f800/f107c0d5.jpeg?s=dbab639670af5f628d993f464c67bbcd95df3b7a",
+    "is_active": true
+  },
+  {
+    "item_name": "Clefable #79 Pokemon Twilight Masquerade",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11378006766-clefable-79-pokemon-twilight-masquerade",
+    "image_url": "https://images1.vinted.net/t/04_0240b_MUzQXgBWU8DuyCV2RqHnGwts/f800/4ac17c15.jpeg?s=c19f5428f4fc677c21ba4b14d71c1ef3b95993d7",
+    "is_active": true
+  },
+  {
+    "item_name": "Alcremie [Reverse Holo] #65 Pokemon Stellar Crown",
+    "price": "10.0 PLN",
+    "url": "https://www.vinted.pl/items/11377943430-alcremie-reverse-holo-65-pokemon-stellar-crown",
+    "image_url": "https://images1.vinted.net/t/06_010df_YRW7CgKey1sm7R3giYhUHgcq/f800/2f000937.jpeg?s=32e5bb0d135aa9477b04c290d0fe1de68b1375b7",
+    "is_active": true
+  },
+  {
+    "item_name": "Sprigatito #13 Pokemon Paldea Evolved",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377928370-sprigatito-13-pokemon-paldea-evolved",
+    "image_url": "https://images1.vinted.net/t/04_0112b_u794Mgwvyx2kbo2SvdoQxp2K/f800/11386fbf.jpeg?s=08b8564fa5a278427ffa28b9c4fb4f797f249611",
+    "is_active": true
+  },
+  {
+    "item_name": "Enamorus V #TG18 Pokemon Lost Origin",
+    "price": "48.0 PLN",
+    "url": "https://www.vinted.pl/items/11377925637-enamorus-v-tg18-pokemon-lost-origin",
+    "image_url": "https://images1.vinted.net/t/05_01be9_EVTyeAhXZeUN9tcVY8wC33Sz/f800/26d0f408.jpeg?s=7c98860260f960b97be02a6bb6d915ac4ea0a1dd",
+    "is_active": true
+  },
+  {
+    "item_name": "Wingull [Reverse Holo] #38 Pokemon Journey Together",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11377922919-wingull-reverse-holo-38-pokemon-journey-together",
+    "image_url": "https://images1.vinted.net/t/05_01a95_uTChNvq8w7ZaVvXNKFY4ZiEB/f800/fe6b9eb3.jpeg?s=7584bbe65e33384af12dfb3840f46d86190b0cea",
+    "is_active": true
+  },
+  {
+    "item_name": "Butterfree #3 Pokemon Journey Together",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11377920237-butterfree-3-pokemon-journey-together",
+    "image_url": "https://images1.vinted.net/t/05_000b3_GMrdpSyyGzJcX6vszYxZL4xT/f800/5a17e8cf.jpeg?s=e0e5ae5cdd5cc99f039d69fb636e940f46a817e2",
+    "is_active": true
+  },
+  {
+    "item_name": "Sprigatito [Holo] #1 Pokemon McDonalds 2023",
+    "price": "24.0 PLN",
+    "url": "https://www.vinted.pl/items/11377917636-sprigatito-holo-1-pokemon-mcdonalds-2023",
+    "image_url": "https://images1.vinted.net/t/06_02447_eEnfFWFKTNLNa15ei6dzeC9r/f800/657629e5.jpeg?s=2523181f9cf222009dc29abae2e30021d3383477",
+    "is_active": true
+  },
+  {
+    "item_name": "Eevee Ex #126 Pokemon Japanese Terastal Festival",
+    "price": "28.0 PLN",
+    "url": "https://www.vinted.pl/items/11377807432-eevee-ex-126-pokemon-japanese-terastal-festival",
+    "image_url": "https://images1.vinted.net/t/05_01b59_t7DgKmonJBWj3hczNGNHaBov/f800/0384b83d.jpeg?s=9ce4eeb6ed2d9dacdebdc7a25770915b51d0e6b9",
+    "is_active": true
+  },
+  {
+    "item_name": "Slowpoke #79 Pokemon Scarlet & Violet 151",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11377803418-slowpoke-79-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/05_0014d_soTXAeKUEgZitqVaMrb5YNj8/f800/daf73912.jpeg?s=7b7f65b93592802cc6bf2f84df144e7b41071401",
+    "is_active": true
+  },
+  {
+    "item_name": "Rayquaza [Holo] #153 Pokemon Ascended Heroes",
+    "price": "10.0 PLN",
+    "url": "https://www.vinted.pl/items/11377800114-rayquaza-holo-153-pokemon-ascended-heroes",
+    "image_url": "https://images1.vinted.net/t/06_00216_imNhduZpHVqrwN1aLmeVFWqJ/f800/da643850.jpeg?s=42b63330cd9d2f1c9eb93f77666cf0a8a5fea548",
+    "is_active": true
+  },
+  {
+    "item_name": "Caterpie [Reverse Holo] #1 Pokemon Journey Together",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11377796822-caterpie-reverse-holo-1-pokemon-journey-together",
+    "image_url": "https://images1.vinted.net/t/04_02367_dtTPF1KDoN6TKZsJGedUsDdp/f800/8e7f468b.jpeg?s=e9a82862bab78c5813bcc272fa12e3304fc06056",
+    "is_active": true
+  },
+  {
+    "item_name": "Clefairy #78 Pokemon Twilight Masquerade",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377793471-clefairy-78-pokemon-twilight-masquerade",
+    "image_url": "https://images1.vinted.net/t/05_01f65_6sjfND2HyFrRjtoX6mmRgTzd/f800/9968e1b3.jpeg?s=9665ad02f4c2e6ce24f78f274ecd89adf7b79011",
+    "is_active": true
+  },
+  {
+    "item_name": "Team Rocket's Energy #182 Pokemon Destined Rivals",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377790541-team-rockets-energy-182-pokemon-destined-rivals",
+    "image_url": "https://images1.vinted.net/t/05_00861_14uUKpJsC9Zq2Vnx6VKfHEd8/f800/f955572e.jpeg?s=6ac65d37335418d658308e6403de654f01ce04e7",
+    "is_active": true
+  },
+  {
+    "item_name": "Beedrill [Holo] #15 Pokemon Scarlet & Violet 151",
+    "price": "10.0 PLN",
+    "url": "https://www.vinted.pl/items/11377787446-beedrill-holo-15-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/06_0054a_B8m7QEyEq6epPLcoUi2HfCnF/f800/5910c2b5.jpeg?s=76b1a69735b5c6d877da06a2d8f3d3e10d398472",
+    "is_active": true
+  },
+  {
+    "item_name": "Ivysaur #2 Pokemon Scarlet & Violet 151",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11377783841-ivysaur-2-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/05_0213c_Qukr8vcYwUALdW2geAnYX1KK/f800/a6bb75aa.jpeg?s=df07c3e0f01e3f2ad2b4b38a410e4cac3177fc02",
+    "is_active": true
+  },
+  {
+    "item_name": "Doublade [Reverse Holo] #133 Pokemon Paradox Rift",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11377780652-doublade-reverse-holo-133-pokemon-paradox-rift",
+    "image_url": "https://images1.vinted.net/t/04_02509_KmPUoAbXgKeXY9dibXYrdXq4/f800/0975912b.jpeg?s=8ae0fe1fa86d900f3ff61670ee6c163a86bd5225",
+    "is_active": true
+  },
+  {
+    "item_name": "Raihan [Holo] #140 Pokemon Crown Zenith",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11377777500-raihan-holo-140-pokemon-crown-zenith",
+    "image_url": "https://images1.vinted.net/t/02_00509_BQWoJoM9DeKbE6RyaFL46VLT/f800/e0bc7f79.jpeg?s=3b533b1d65d3b8f23024f3b0d28dab150d91ce33",
+    "is_active": true
+  },
+  {
+    "item_name": "Snorlax #63 Pokemon Perfect Order",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11377774223-snorlax-63-pokemon-perfect-order",
+    "image_url": "https://images1.vinted.net/t/01_000f2_fLvy6zQW97B3SbsPz4ULwMKE/f800/996901d6.jpeg?s=99c5317403d0241cbb239ead502da1b09ffb49da",
+    "is_active": true
+  },
+  {
+    "item_name": "Marnie's Pride #145 Pokemon Brilliant Stars",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11377768248-marnies-pride-145-pokemon-brilliant-stars",
+    "image_url": "https://images1.vinted.net/t/03_00f1b_zzjz1QR1QiBTxL6BJ6dQ8e1x/f800/eebf3a00.jpeg?s=947909c36919cb76c6fcc9f4ad1738a34d053e60",
+    "is_active": true
+  },
+  {
+    "item_name": "Riolu #71 Pokemon Crown Zenith",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377764220-riolu-71-pokemon-crown-zenith",
+    "image_url": "https://images1.vinted.net/t/02_0031d_cmeqqYcWqxZp9LDuEjYCXZjA/f800/9a8a8e57.jpeg?s=3b3b7ef29a83ab9686a6bbcd4c6570f23654da25",
+    "is_active": true
+  },
+  {
+    "item_name": "Energy Sticker #159 Pokemon Scarlet & Violet 151",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377760856-energy-sticker-159-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/02_01082_8o7yUXGw5MEiGN1XbAA7tfYZ/f800/021ad353.jpeg?s=4f315f40b1c5f9ae6b0f09333da9ab7a8cc6d2ef",
+    "is_active": true
+  },
+  {
+    "item_name": "Pincurchin #56 Pokemon Crown Zenith",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11377572755-pincurchin-56-pokemon-crown-zenith",
+    "image_url": "https://images1.vinted.net/t/06_02629_eHxWHpEc3gsK6ZG76Wg6ZWEd/f800/a8bdc7ad.jpeg?s=873f09f5d03ccd84cb983f63ce242dc3a1d1b91a",
+    "is_active": true
+  },
+  {
+    "item_name": "Whirlipede #116 Pokemon Twilight Masquerade",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11377569860-whirlipede-116-pokemon-twilight-masquerade",
+    "image_url": "https://images1.vinted.net/t/04_00f23_v5eECwXkezCjm5P4JTEnvErd/f800/4c4bbbff.jpeg?s=83368d4619b32f8e994804b6f8ed679a2fcad0ca",
+    "is_active": true
+  },
+  {
+    "item_name": "Venipede #115 Pokemon Twilight Masquerade",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377566656-venipede-115-pokemon-twilight-masquerade",
+    "image_url": "https://images1.vinted.net/t/05_02513_wWFqwKM7Ky8JrhiwEEzdNaur/f800/97afd04f.jpeg?s=ffafc98be3a7a8424604a2da72acb20b67beab84",
+    "is_active": true
+  },
+  {
+    "item_name": "Venipede #105 Pokemon Chilling Reign",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377563233-venipede-105-pokemon-chilling-reign",
+    "image_url": "https://images1.vinted.net/t/01_008b4_rLS7dcF2Tg45qqvBnbvkKCRd/f800/0a282393.jpeg?s=fc33c2a560f8ac30c5b4a07ebe635ff41b571058",
+    "is_active": true
+  },
+  {
+    "item_name": "Whirlipede #106 Pokemon Chilling Reign",
+    "price": "6.0 PLN",
+    "url": "https://www.vinted.pl/items/11377559977-whirlipede-106-pokemon-chilling-reign",
+    "image_url": "https://images1.vinted.net/t/04_02623_oacZWFbWzbQhcAdsZfohbmdS/f800/7016defb.jpeg?s=48200874f3100ce4ccebcdddb6a4be0333b4a648",
+    "is_active": true
+  },
+  {
+    "item_name": "Whirlipede #73 Pokemon Boundaries Crossed",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11377556701-whirlipede-73-pokemon-boundaries-crossed",
+    "image_url": "https://images1.vinted.net/t/01_01f0e_DkgyKxVZcfkkuFyLYHBja8ya/f800/8819a6ca.jpeg?s=d0edc50ce8af771f314238974cdba3c9de8eccda",
+    "is_active": true
+  },
+  {
+    "item_name": "Clefairy #35 Pokemon Scarlet & Violet 151",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11376780898-clefairy-35-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/05_0170a_xq3ZBHJM4wj4SQocotsfZ9Qu/f800/233a85d3.jpeg?s=a5e5cea7ea340070583079e38e25042993a1f093",
+    "is_active": true
+  },
+  {
+    "item_name": "Mew #65 Pokemon 30th Celebration",
+    "price": "14.0 PLN",
+    "url": "https://www.vinted.pl/items/11376772830-mew-65-pokemon-30th-celebration",
+    "image_url": "https://images1.vinted.net/t/06_00391_kzExAqB8g7wRuD4UwLwjdLGE/f800/6b58949e.jpeg?s=abe6a82ba06deee9d09f9c73b1735256c04028a7",
+    "is_active": true
+  },
+  {
+    "item_name": "Moltres [Holo] #146 Pokemon Scarlet & Violet 151",
+    "price": "14.0 PLN",
+    "url": "https://www.vinted.pl/items/11376769367-moltres-holo-146-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/03_0202a_XVnDgDA1eTXqMcrNoDoj9K9t/f800/023bcd94.jpeg?s=b44b189a1c176883f9105c5dfdd5bb89ce69a3ff",
+    "is_active": true
+  },
+  {
+    "item_name": "Gengar [Holo] #50 Pokemon Perfect Order",
+    "price": "16.0 PLN",
+    "url": "https://www.vinted.pl/items/11376765270-gengar-holo-50-pokemon-perfect-order",
+    "image_url": "https://images1.vinted.net/t/06_01eb4_uUm9Vvp78o2AQUdjTi9aUFU7/f800/d64fdd93.jpeg?s=b86c6b5c0cba2c522686175b3bc44d104b46aff5",
+    "is_active": true
+  },
+  {
+    "item_name": "Glaceon [Holo] #25 Pokemon Prismatic Evolutions",
+    "price": "14.0 PLN",
+    "url": "https://www.vinted.pl/items/11376761631-glaceon-holo-25-pokemon-prismatic-evolutions",
+    "image_url": "https://images1.vinted.net/t/04_023e9_DHywxxx6niZ95Pdx3niN8d1v/f800/374738e3.jpeg?s=662302bd4789fd0f208cb803a7d2315c2d3a58dd",
+    "is_active": true
+  },
+  {
+    "item_name": "Dragonite [Holo] #149 Pokemon Scarlet & Violet 151",
+    "price": "18.0 PLN",
+    "url": "https://www.vinted.pl/items/11376757646-dragonite-holo-149-pokemon-scarlet-violet-151",
+    "image_url": "https://images1.vinted.net/t/03_00c8e_VKAAKcNKKRu8GFosziSwcG7h/f800/cdb0bfa6.jpeg?s=43279cdc97e3e338c4b4d99bcad2a8a831c03ed7",
+    "is_active": true
+  },
+  {
+    "item_name": "Raichu #64 Pokemon Paldea Evolved",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11376753440-raichu-64-pokemon-paldea-evolved",
+    "image_url": "https://images1.vinted.net/t/05_01336_J5Gz5Tro4DXagA4BvoVRWN6n/f800/1ee29981.jpeg?s=8380e5b221b91dbc534e58a50a3a24aa6df7500f",
+    "is_active": true
+  },
+  {
+    "item_name": "Charmander #11 Pokemon Phantasmal Flames",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11376749857-charmander-11-pokemon-phantasmal-flames",
+    "image_url": "https://images1.vinted.net/t/06_012c3_oRdhkEpXpEFgVwffPcZx393D/f800/93e885cd.jpeg?s=d0f2ade29504ff3ee0cb939d15c60b7fa6065c32",
+    "is_active": true
+  },
+  {
+    "item_name": "Victini [Holo] #12 Pokemon Black Bolt",
+    "price": "8.0 PLN",
+    "url": "https://www.vinted.pl/items/11376632003-victini-holo-12-pokemon-black-bolt",
+    "image_url": "https://images1.vinted.net/t/06_007a3_TY2iy7xTUuAk4w9mSg7FCXJH/f800/452d4256.jpeg?s=c07a6d096c45186f8b1bca4dbb4687a3931fd1bd",
+    "is_active": true
+  },
+  {
+    "item_name": "Natu [Reverse Holo] #25 Pokemon Paldean Fates",
+    "price": "7.0 PLN",
+    "url": "https://www.vinted.pl/items/11376510749-natu-reverse-holo-25-pokemon-paldean-fates",
+    "image_url": "https://images1.vinted.net/t/02_0160f_6hneg8TpkmcJyKg47iHBrUJA/f800/5932fd53.jpeg?s=69e0f83b3880198e2955fe4879d59ffe7ab98230",
+    "is_active": true
+  },
+  {
+    "item_name": "Murkrow #131 Pokemon Paldea Evolved",
+    "price": "5.0 PLN",
+    "url": "https://www.vinted.pl/items/11376506951-murkrow-131-pokemon-paldea-evolved",
+    "image_url": "https://images1.vinted.net/t/05_0211e_USMhwKzqd1mgqFPWNi3h41jx/f800/b494d76a.jpeg?s=9e4e138a65b58683fb940de11e7bef29f8e1272d",
+    "is_active": true
+  },
+  {
+    "item_name": "Pokemon Japanese Card Non-Holo Trainer Sabrina'sPsychic Control",
+    "price": "65.0 PLN",
+    "url": "https://www.vinted.pl/items/11376441563-pokemon-japanese-card-non-holo-trainer-sabrinaspsychic-control",
+    "image_url": "https://images1.vinted.net/t/03_00045_AHYPAALiVmX3a6mQXbYnjcCb/f800/539a68bf.jpeg?s=2e589a76b5d90ed953b34e0f61da21c6a950813b",
+    "is_active": true
+  },
+  {
     "item_name": "Poke Pad #126 Pokemon 30th Celebration",
     "price": "12.0 PLN",
     "url": "https://www.vinted.pl/items/11338901647-poke-pad-126-pokemon-30th-celebration",
@@ -11,13 +557,6 @@
     "price": "18.0 PLN",
     "url": "https://www.vinted.pl/items/11338899776-ns-zoroark-ex-137-pokemon-ascended-heroes",
     "image_url": "https://images1.vinted.net/t/06_00657_tnvJAFodswYwmR582KgD3epy/f800/5dc80a3b.jpeg?s=b9df655cd428e40d49bb8c428e27fbe63897c433",
-    "is_active": true
-  },
-  {
-    "item_name": "Budew [Prize Pack] #4 Pokemon Prismatic Evolutions",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11338897468-budew-prize-pack-4-pokemon-prismatic-evolutions",
-    "image_url": "https://images1.vinted.net/t/06_010d7_K11TeYN3FMefgRnRikeZ65yz/f800/15243e2a.jpeg?s=3427f566896d2304e6c6409e8924d78288f65f63",
     "is_active": true
   },
   {
@@ -56,24 +595,10 @@
     "is_active": true
   },
   {
-    "item_name": "Slowpoke #79 Pokemon Scarlet & Violet 151",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11338842348-slowpoke-79-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/05_01604_JKx2d5c4ZNqQHYRKA5KzpuQA/f800/af842b63.jpeg?s=887124f418ad91fefc0d96b578391551068a0ca4",
-    "is_active": true
-  },
-  {
     "item_name": "Poliwhirl #61 Pokemon Scarlet & Violet 151",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/11338840523-poliwhirl-61-pokemon-scarlet-violet-151",
     "image_url": "https://images1.vinted.net/t/05_0173e_zcsc9SbAATW54h11ka6mcgy2/f800/c18b1de4.jpeg?s=6ccc2469e33e65489771785455f1824106a2f6d1",
-    "is_active": true
-  },
-  {
-    "item_name": "Rayquaza [Holo] #153 Pokemon Ascended Heroes",
-    "price": "10.0 PLN",
-    "url": "https://www.vinted.pl/items/11338838566-rayquaza-holo-153-pokemon-ascended-heroes",
-    "image_url": "https://images1.vinted.net/t/05_0072a_xdLMNGVXNQbbBx4eoj3vhDuf/f800/abcab5ae.jpeg?s=ddea0438281bb37cd38870d2fd8d58e4df88eb99",
     "is_active": true
   },
   {
@@ -123,13 +648,6 @@
     "price": "6.0 PLN",
     "url": "https://www.vinted.pl/items/11338822118-lickilicky-139-pokemon-lost-origin",
     "image_url": "https://images1.vinted.net/t/03_006ef_hrNzpk4BwMnBXPmjBFFRDWE1/f800/0ca4daff.jpeg?s=728fe21c9341f2152914e3d6d6c6f05cc335da01",
-    "is_active": true
-  },
-  {
-    "item_name": "Vulpix [Reverse Holo] #16 Pokemon Surging Sparks",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11338820061-vulpix-reverse-holo-16-pokemon-surging-sparks",
-    "image_url": "https://images1.vinted.net/t/05_01540_FBjZE7QvMmmWGLuephhR1R3M/f800/b149b098.jpeg?s=2764e3b44ca6f3604ea3b70fc5b728bf6f270fc8",
     "is_active": true
   },
   {
@@ -186,13 +704,6 @@
     "price": "24.0 PLN",
     "url": "https://www.vinted.pl/items/11338675985-lillies-comfey-sv-p-199-scarlet-violet-promos",
     "image_url": "https://images1.vinted.net/t/06_0190a_trTS97SBZ9SQAm2oRaFV6vF7/f800/6f94d057.jpeg?s=2e067b47670e63286e255a03442b37462ed4a9c0",
-    "is_active": true
-  },
-  {
-    "item_name": "Maushold #74 Pokemon Paldean Fates",
-    "price": "9.0 PLN",
-    "url": "https://www.vinted.pl/items/11338076911-maushold-74-pokemon-paldean-fates",
-    "image_url": "https://images1.vinted.net/t/01_0138f_ZySp753FHKX3mgPkUpYBRAQ9/f800/bb7aa772.jpeg?s=9b814a9c8811cccc5822e7b2988cee416c6ac963",
     "is_active": true
   },
   {
@@ -315,13 +826,6 @@
     "is_active": true
   },
   {
-    "item_name": "Caterpie [Reverse Holo] #1 Pokemon Journey Together",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/11338434041-caterpie-reverse-holo-1-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/04_011a7_nhAvAP7mRTTRCJYU27TH3JuE/f800/87cb12ff.jpeg?s=18d24a78451dda3e0a81c347826249a5d4318485",
-    "is_active": true
-  },
-  {
     "item_name": "Kecleon #118 Pokemon Japanese Super Electric Breaker",
     "price": "28.0 PLN",
     "url": "https://www.vinted.pl/items/11338431099-kecleon-118-pokemon-japanese-super-electric-breaker",
@@ -382,13 +886,6 @@
     "price": "12.0 PLN",
     "url": "https://www.vinted.pl/items/11338310091-krabby-reverse-holo-98-pokemon-scarlet-violet-151",
     "image_url": "https://images1.vinted.net/t/02_024bc_fXZP1Lu52r5tHeWo2KJ8ABb4/f800/f949cf38.jpeg?s=efc5bca6bf3c72bd3c92b68cdc5d2ec898b175d0",
-    "is_active": true
-  },
-  {
-    "item_name": "Tentacruel [Reverse Holo] #73 Pokemon Scarlet & Violet 151",
-    "price": "12.0 PLN",
-    "url": "https://www.vinted.pl/items/11338307626-tentacruel-reverse-holo-73-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/02_011ce_Z4MB4NXEeqXnikyP22KVq7jJ/f800/e8db6952.jpeg?s=328c4c77838bb39f5f7ca728d5e2b6a420542b20",
     "is_active": true
   },
   {
@@ -476,13 +973,6 @@
     "is_active": true
   },
   {
-    "item_name": "Maushold #158 Pokemon Surging Sparks",
-    "price": "10.0 PLN",
-    "url": "https://www.vinted.pl/items/11338082816-maushold-158-pokemon-surging-sparks",
-    "image_url": "https://images1.vinted.net/t/06_012a3_whVW6omUDFZz3fHjJmu4nSxj/f800/d64df258.jpeg?s=cb851bccb69c39c795620cbc13a684390458cd75",
-    "is_active": true
-  },
-  {
     "item_name": "Maushold #125 Pokemon 30th Celebration",
     "price": "12.0 PLN",
     "url": "https://www.vinted.pl/items/11338079688-maushold-125-pokemon-30th-celebration",
@@ -560,20 +1050,6 @@
     "is_active": true
   },
   {
-    "item_name": "Clefairy #35 Pokemon Scarlet & Violet 151",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/11337959262-clefairy-35-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/01_0113d_QLj8tSZu5a3JuotimRGNkLZT/f800/64ef4358.jpeg?s=e98914b8f75048402c2205616aac91cb28cf1e0d",
-    "is_active": true
-  },
-  {
-    "item_name": "Clefairy #78 Pokemon Twilight Masquerade",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/11337956059-clefairy-78-pokemon-twilight-masquerade",
-    "image_url": "https://images1.vinted.net/t/06_00d86_vBXLmRhGrwffD4FrACCowUbD/f800/93f3808f.jpeg?s=f7efcef53ea2d43caac91a4f4af354684b3ece27",
-    "is_active": true
-  },
-  {
     "item_name": "Hatenna #71 Pokemon Chilling Reign",
     "price": "6.0 PLN",
     "url": "https://www.vinted.pl/items/11337953157-hatenna-71-pokemon-chilling-reign",
@@ -588,24 +1064,10 @@
     "is_active": true
   },
   {
-    "item_name": "Bulbasaur #1 Pokemon Go",
-    "price": "12.0 PLN",
-    "url": "https://www.vinted.pl/items/11337886999-bulbasaur-1-pokemon-go",
-    "image_url": "https://images1.vinted.net/t/06_012c2_VEUya3uM2sgzvr37ei64PmVW/f800/aaa9f6bf.jpeg?s=e2e988619e87b8a361f154f6867a0cd6e94121ec",
-    "is_active": true
-  },
-  {
     "item_name": "Psyduck #54 Pokemon Scarlet & Violet 151",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/11337884230-psyduck-54-pokemon-scarlet-violet-151",
     "image_url": "https://images1.vinted.net/t/01_00f40_q5p8N1gCwqN5WBjqvHEFXumb/f800/43ed1900.jpeg?s=3bbf1fcdd3363eb529860762199c97c358c68ff3",
-    "is_active": true
-  },
-  {
-    "item_name": "Piplup [Reverse Holo] #27 Pokemon Phantasmal Flames",
-    "price": "9.0 PLN",
-    "url": "https://www.vinted.pl/items/11337881610-piplup-reverse-holo-27-pokemon-phantasmal-flames",
-    "image_url": "https://images1.vinted.net/t/02_01a13_bxDWmcPMif1AnxYejEQoYiYe/f800/63d0b136.jpeg?s=b9dadf01680f6db19abc55a2caf0d58cf6520c23",
     "is_active": true
   },
   {
@@ -669,20 +1131,6 @@
     "price": "175.0 PLN",
     "url": "https://www.vinted.pl/items/11337692753-sabrinas-gaze-pokemon-japanese-challenge-from-the-darkness-banned-card",
     "image_url": "https://images1.vinted.net/t/06_01424_DCPZMGY546LK97a7f96NF9Em/f800/403b84e9.jpeg?s=08c1c777d0239fb583c23b4886f1a062f22e9e59",
-    "is_active": true
-  },
-  {
-    "item_name": "Team Rocket's Energy #182 Pokemon Destined Rivals",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/11337658576-team-rockets-energy-182-pokemon-destined-rivals",
-    "image_url": "https://images1.vinted.net/t/01_00bad_2KhQ7KsP1357jfwA52G5rKfJ/f800/d40e545b.jpeg?s=ed2825e86a99bdf324a72d3d9d765f436b66c5f3",
-    "is_active": true
-  },
-  {
-    "item_name": "Twist Mountain #101 Pokemon Dark Explorers",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/11337655366-twist-mountain-101-pokemon-dark-explorers",
-    "image_url": "https://images1.vinted.net/t/06_00d99_mnWiXk4rzkGHMykkvUVU9YzQ/f800/c8c0ab19.jpeg?s=f471094b1c403cd39091ecc97277b54e8698694b",
     "is_active": true
   },
   {
@@ -819,24 +1267,10 @@
     "is_active": true
   },
   {
-    "item_name": "Mew #65 Pokemon 30th Celebration",
-    "price": "12.0 PLN",
-    "url": "https://www.vinted.pl/items/11337126936-mew-65-pokemon-30th-celebration",
-    "image_url": "https://images1.vinted.net/t/01_02093_7iDweAsAtQ1eew35Yr8Ltg81/f800/f016180e.jpeg?s=5aa6b4ca66c950b39751f7bb78cfcc35ee2a5f32",
-    "is_active": true
-  },
-  {
     "item_name": "Snom #84 Pokemon Fusion Strike",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/11337122539-snom-84-pokemon-fusion-strike",
     "image_url": "https://images1.vinted.net/t/03_01968_A2MA4r1ss8xWBnp4Dw4aSWVH/f800/ee9ec12a.jpeg?s=9acb7b4da16357b8597c335011ff7f757fde2074",
-    "is_active": true
-  },
-  {
-    "item_name": "Snom #45 Pokemon Temporal Forces",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/11337118378-snom-45-pokemon-temporal-forces",
-    "image_url": "https://images1.vinted.net/t/04_02270_wFSJzxCYZpY8YKgXdWsFmrXu/f800/3895772d.jpeg?s=b406c9611512efbb798ab26bb3fa4b2b335d07cc",
     "is_active": true
   },
   {
@@ -879,13 +1313,6 @@
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/11337089374-lampent-25-pokemon-lost-origin",
     "image_url": "https://images1.vinted.net/t/01_00a26_cfZxjGk6EYVG3WbZ4s85FLe3/f800/3e3a4010.jpeg?s=ddd2990a70ed08ce94eeb9e0d262b9f13775ce5e",
-    "is_active": true
-  },
-  {
-    "item_name": "Snom #52 Pokemon Ascended Heroes",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/11337085089-snom-52-pokemon-ascended-heroes",
-    "image_url": "https://images1.vinted.net/t/06_00240_F4g14FhjwDP1v9Jd3SFZzkwq/f800/fc6c9cb2.jpeg?s=7d01c0abaa905770153b5047a3b627862e82bfa0",
     "is_active": true
   },
   {
@@ -1141,27 +1568,6 @@
     "is_active": true
   },
   {
-    "item_name": "Xerneas [Holo] #78 Pokemon Vivid Voltage",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11336905854-xerneas-holo-78-pokemon-vivid-voltage",
-    "image_url": "https://images1.vinted.net/t/01_01559_fqMXtz92B7UDWKya7H14VXen/f800/d881de47.jpeg?s=1b0df1645042b48fbd4213a17691b0a790e5fd38",
-    "is_active": true
-  },
-  {
-    "item_name": "Moltres [Holo] #146 Pokemon Scarlet & Violet 151",
-    "price": "12.0 PLN",
-    "url": "https://www.vinted.pl/items/11336899867-moltres-holo-146-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/06_00487_qqS4qqVJBeNke54wvAipzG2Z/f800/4657cb1e.jpeg?s=58f43821261b1c828636e483650b3e2e21ee45e7",
-    "is_active": true
-  },
-  {
-    "item_name": "Beedrill [Holo] #15 Pokemon Scarlet & Violet 151",
-    "price": "10.0 PLN",
-    "url": "https://www.vinted.pl/items/11336893812-beedrill-holo-15-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/05_0001e_5G7L43ENpyCRQSuYLobwhXo1/f800/1a320dfa.jpeg?s=5876675845419a24fff587582627e8a41031b668",
-    "is_active": true
-  },
-  {
     "item_name": "Xerneas #12 Pokemon Celebrations",
     "price": "12.0 PLN",
     "url": "https://www.vinted.pl/items/11336887471-xerneas-12-pokemon-celebrations",
@@ -1173,13 +1579,6 @@
     "price": "35.0 PLN",
     "url": "https://www.vinted.pl/items/11336433445-frosmoth-192-pokemon-japanese-vmax-climax",
     "image_url": "https://images1.vinted.net/t/02_0142f_ht9K7ozEfry9xwN5MefybfXB/f800/e54ac047.jpeg?s=a925c7f34b46afcf10c6006f6e123a5144bd6b93",
-    "is_active": true
-  },
-  {
-    "item_name": "Ivysaur #2 Pokemon Scarlet & Violet 151",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11336334659-ivysaur-2-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/06_00410_rXUn8kawyQU2ExrXbhhL4kMe/f800/69e9e1c8.jpeg?s=268038dd4f5300d36f0f9f7fdacb568bf749f498",
     "is_active": true
   },
   {
@@ -1309,13 +1708,6 @@
     "is_active": true
   },
   {
-    "item_name": "Gengar [Holo] #50 Pokemon Perfect Order",
-    "price": "15.0 PLN",
-    "url": "https://www.vinted.pl/items/11335973692-gengar-holo-50-pokemon-perfect-order",
-    "image_url": "https://images1.vinted.net/t/06_006d1_NgkY99RPwXnSM4LBFhccxpaG/f800/4ca837df.jpeg?s=f7b3be1737c40331f7bfe5fe3a44226cebb6b6a0",
-    "is_active": true
-  },
-  {
     "item_name": "Charmander #26 Pokemon Obsidian Flames",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/11335968734-charmander-26-pokemon-obsidian-flames",
@@ -1348,13 +1740,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/11335949413-haxorus-holo-46-pokemon-shrouded-fable",
     "image_url": "https://images1.vinted.net/t/03_01b2e_PdRQnUfxDgdE2pzmsSkNL6HW/f800/da6b0444.jpeg?s=9011001f5e6b5a4d585d0919f4b98a013ba11dfe",
-    "is_active": true
-  },
-  {
-    "item_name": "Eevee #51 Pokemon Jungle",
-    "price": "25.0 PLN",
-    "url": "https://www.vinted.pl/items/11335944680-eevee-51-pokemon-jungle",
-    "image_url": "https://images1.vinted.net/t/06_02452_p7ahpBxV8nBMGfKsiWWtgfz7/f800/34cdcf12.jpeg?s=a25b5417306a6d9736014b86976a069d1885b224",
     "is_active": true
   },
   {
@@ -1446,13 +1831,6 @@
     "price": "6.0 PLN",
     "url": "https://www.vinted.pl/items/11269598417-snorunt-41-pokemon-silver-tempest",
     "image_url": "https://images1.vinted.net/t/01_01972_nN4LefojKqqZ7VGkHRcPBykW/f800/8816c1de.jpeg?s=95eb0aa572eaea049c8806f80034438a56ea5e44",
-    "is_active": true
-  },
-  {
-    "item_name": "Glaceon [Cosmo Holo] #171 Pokemon Promo",
-    "price": "25.0 PLN",
-    "url": "https://www.vinted.pl/items/11269476726-glaceon-cosmo-holo-171-pokemon-promo",
-    "image_url": "https://images1.vinted.net/t/05_01265_FnzHtRrwqGykEpyGFr9pqKcE/f800/6cb29e02.jpeg?s=b21409bd8ea9d1e8719ee5b27f46d49ea130c9ef",
     "is_active": true
   },
   {
@@ -1680,13 +2058,6 @@
     "is_active": true
   },
   {
-    "item_name": "Glaceon [Holo] #25 Pokemon Prismatic Evolutions",
-    "price": "14.0 PLN",
-    "url": "https://www.vinted.pl/items/11234667625-glaceon-holo-25-pokemon-prismatic-evolutions",
-    "image_url": "https://images1.vinted.net/t/04_024b6_cGUXWUg9YfN1R6Ez8tbaPwE6/f800/e8fccc11.jpeg?s=30366c6be180de6d46357be37436fa077bee5957",
-    "is_active": true
-  },
-  {
     "item_name": "Vaporeon [Holo] #22 Pokemon Prismatic Evolutions",
     "price": "14.0 PLN",
     "url": "https://www.vinted.pl/items/11234663911-vaporeon-holo-22-pokemon-prismatic-evolutions",
@@ -1705,13 +2076,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/11234019156-prinplup-reverse-holo-28-pokemon-phantasmal-flames",
     "image_url": "https://images1.vinted.net/t/04_009fc_oCuzdhdSmdGZd3jC7w8vepvA/f800/847d22f8.jpeg?s=ce3fa2fb791836c44b3677f54cefe8c01f441982",
-    "is_active": true
-  },
-  {
-    "item_name": "Doublade [Reverse Holo] #133 Pokemon Paradox Rift",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/11234017125-doublade-reverse-holo-133-pokemon-paradox-rift",
-    "image_url": "https://images1.vinted.net/t/05_012a6_pFmBcCedSTmeFwVFC2MAgeWC/f800/fddafb96.jpeg?s=748046ce0b1e62d0139ca19102ab887c21632bc4",
     "is_active": true
   },
   {
@@ -1824,13 +2188,6 @@
     "price": "35.0 PLN",
     "url": "https://www.vinted.pl/items/11233809894-torchic-holo-11-pokemon-mcdonalds-2021",
     "image_url": "https://images1.vinted.net/t/04_0217f_U15pv8xJxGoKVmtyRtioXp33/f800/57b38d20.jpeg?s=37db6a57703bcea8fe9d54ca4ec3ea89946c9dd1",
-    "is_active": true
-  },
-  {
-    "item_name": "Torchic #67 Pokemon Power Keepers",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11233808195-torchic-67-pokemon-power-keepers",
-    "image_url": "https://images1.vinted.net/t/01_01d72_g6MX16dNFX8RntdEqc5jEsC3/f800/73111472.jpeg?s=a3ef19604469f76248a6a295bfa43bdb27b135cd",
     "is_active": true
   },
   {
@@ -2079,13 +2436,6 @@
     "is_active": true
   },
   {
-    "item_name": "Raihan [Holo] #140 Pokemon Crown Zenith",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/11223784592-raihan-holo-140-pokemon-crown-zenith",
-    "image_url": "https://images1.vinted.net/t/01_01a75_XxNNN3BebdhsR1X7cfQ3TEvc/f800/45cb0445.jpeg?s=c64a582b7524fd003996629c31dfc928734a8af8",
-    "is_active": true
-  },
-  {
     "item_name": "Hitmonchan #81 Pokemon Evolving Skies",
     "price": "6.0 PLN",
     "url": "https://www.vinted.pl/items/11223773362-hitmonchan-81-pokemon-evolving-skies",
@@ -2111,13 +2461,6 @@
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/11223760758-quaxly-50-pokemon-surging-sparks",
     "image_url": "https://images1.vinted.net/t/01_01216_CoMV4qqighcD1Tm2iZseyUUQ/f800/f5ac6bea.jpeg?s=c4896fa570c97db5cc0d8a76f931c602410326db",
-    "is_active": true
-  },
-  {
-    "item_name": "Dusk Ball #175 Pokemon Surging Sparks",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/11223668269-dusk-ball-175-pokemon-surging-sparks",
-    "image_url": "https://images1.vinted.net/t/01_01004_X27gQk36J8cKZDkPDwK6KEvZ/f800/1b6cc84c.jpeg?s=735741d355f0c43c298e1df1a6f6250d4cf6e2f8",
     "is_active": true
   },
   {
@@ -2195,13 +2538,6 @@
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/11222768742-spheal-43-pokemon-surging-sparks",
     "image_url": "https://images1.vinted.net/t/05_01846_4fB9ggJUFpDsxDgZH1q2aX6C/f800/7e10adda.jpeg?s=65a7ac3a5df57c6762279927b5971b2816361419",
-    "is_active": true
-  },
-  {
-    "item_name": "Spheal #29 Pokemon Dragons Exalted",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11222766411-spheal-29-pokemon-dragons-exalted",
-    "image_url": "https://images1.vinted.net/t/03_02479_yCE2LNUa1stvms6JKRo2gnY8/f800/356a3e5a.jpeg?s=70bb33a028924b604e7b83245bdc37a9f4fd797c",
     "is_active": true
   },
   {
@@ -2457,13 +2793,6 @@
     "is_active": true
   },
   {
-    "item_name": "Lapras ex #22 Pokemon Perfect Order",
-    "price": "16.0 PLN",
-    "url": "https://www.vinted.pl/items/11183372729-lapras-ex-22-pokemon-perfect-order",
-    "image_url": "https://images1.vinted.net/t/06_008c9_1frtKC8kaJ2RbTU3V5rmcyrQ/f800/7338c302.jpeg?s=6ab8d8b523343a89eae95d1c3a84c354842e1810",
-    "is_active": true
-  },
-  {
     "item_name": "Wailord #32 Pokemon Crown Zenith",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/11183369664-wailord-32-pokemon-crown-zenith",
@@ -2482,13 +2811,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/11183294082-jigglypuff-83-pokemon-paldea-evolved",
     "image_url": "https://images1.vinted.net/t/05_00cf8_Vxo5PZxsGgNeqWTpWSXR3FRf/f800/a15c99ad.jpeg?s=e75cc2f0e49f4f5d34b9fe92ff7d5397dfe68beb",
-    "is_active": true
-  },
-  {
-    "item_name": "Snorlax #63 Pokemon Perfect Order",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11183291537-snorlax-63-pokemon-perfect-order",
-    "image_url": "https://images1.vinted.net/t/03_01a08_Dpa5GpYrkcftbwpch3FXS47R/f800/e0be7a5a.jpeg?s=7023c6d476bc067847500575f989c373c7ba3495",
     "is_active": true
   },
   {
@@ -2828,13 +3150,6 @@
     "is_active": true
   },
   {
-    "item_name": "Wellspring Mask Ogerpon ex #27 Pokemon Prismatic Evolutions",
-    "price": "16.0 PLN",
-    "url": "https://www.vinted.pl/items/11167246550-wellspring-mask-ogerpon-ex-27-pokemon-prismatic-evolutions",
-    "image_url": "https://images1.vinted.net/t/06_01d8c_x3UWXrmWqbak9Ve5rKpkvbp3/f800/2f5805ee.jpeg?s=f23e7cc2abc5350632dcea91a78694b07cb3585f",
-    "is_active": true
-  },
-  {
     "item_name": "Walking Wake ex #50 Pokemon Temporal Forces",
     "price": "15.0 PLN",
     "url": "https://www.vinted.pl/items/11167234940-walking-wake-ex-50-pokemon-temporal-forces",
@@ -2944,13 +3259,6 @@
     "price": "18.0 PLN",
     "url": "https://www.vinted.pl/items/11167092175-team-rockets-mewtwo-ex-79-pokemon-ascended-heroes",
     "image_url": "https://images1.vinted.net/t/03_01759_d8FH7jmYjPuoRdvAYtaKDD6G/f800/95a743a9.jpeg?s=d22358503579ce4faad5ca93f2d658c008958b17",
-    "is_active": true
-  },
-  {
-    "item_name": "Koraidon ex #121 Pokemon Ascended Heroes",
-    "price": "15.0 PLN",
-    "url": "https://www.vinted.pl/items/11167086630-koraidon-ex-121-pokemon-ascended-heroes",
-    "image_url": "https://images1.vinted.net/t/04_01147_24YpAuH9vVJnAdrzA78GeXYx/f800/9e7b753d.jpeg?s=a55da4d0a2fb395caacb336d6e4b00764549dda3",
     "is_active": true
   },
   {
@@ -3420,13 +3728,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/11143787817-lillies-pearl-reverse-holo-151-pokemon-journey-together",
     "image_url": "https://images1.vinted.net/t/06_0131b_3w69J5xg7JNefbz2sxaNqFb1/f800/b77673ac.jpeg?s=c19dd65f9a250032e4aaf899bb176e927439344a",
-    "is_active": true
-  },
-  {
-    "item_name": "Marnie's Pride #145 Pokemon Brilliant Stars",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/11143724457-marnies-pride-145-pokemon-brilliant-stars",
-    "image_url": "https://images1.vinted.net/t/06_0212b_oPudiaA5TRwsa6C4BJM3dyQq/f800/9ee1b68c.jpeg?s=806a82a446be1911d8dfdf3e07cba8e97e29cab4",
     "is_active": true
   },
   {
@@ -4235,13 +4536,6 @@
     "is_active": true
   },
   {
-    "item_name": "Pikachu #37 Pokemon 30th Celebration",
-    "price": "15.0 PLN",
-    "url": "https://www.vinted.pl/items/11077092675-pikachu-37-pokemon-30th-celebration",
-    "image_url": "https://images1.vinted.net/t/06_0042a_bVuwuhWCLEicrchzKkox1NyA/f800/e6869bd6.jpeg?s=036273f03e07fadb03d74915cf4bf1306804f826",
-    "is_active": true
-  },
-  {
     "item_name": "Pikachu #46 Pokemon 30th Celebration",
     "price": "15.0 PLN",
     "url": "https://www.vinted.pl/items/11077088003-pikachu-46-pokemon-30th-celebration",
@@ -4417,13 +4711,6 @@
     "is_active": true
   },
   {
-    "item_name": "Pokémon Sprigatito - Plastikowa moneta",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/11073935051-pokemon-sprigatito-plastikowa-moneta",
-    "image_url": "https://images1.vinted.net/t/01_01930_3u4nAjbUfRd8j5xDTXjoSbWN/f800/55007c52.jpeg?s=cf946ebb6b76f903ec6601cee618d5dd38672af7",
-    "is_active": true
-  },
-  {
     "item_name": "Pokemon TCG Scarlet & Violet: Quaxly Coin Żeton Moneta",
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/11073919758-pokemon-tcg-scarlet-violet-quaxly-coin-zeton-moneta",
@@ -4519,13 +4806,6 @@
     "price": "28.0 PLN",
     "url": "https://www.vinted.pl/items/11073137505-kingambit-89-pokemon-japanese-scarlet-ex",
     "image_url": "https://images1.vinted.net/t/01_00147_Fy95NuJXESk6m5NEoZE4BDzy/f800/e45dad94.jpeg?s=5c1e45bc271a2fdc9f14e1d50594ea18fe8766b8",
-    "is_active": true
-  },
-  {
-    "item_name": "Leafeon [Reverse Holo] #11 Pokemon Twilight Masquerade",
-    "price": "14.0 PLN",
-    "url": "https://www.vinted.pl/items/11073109211-leafeon-reverse-holo-11-pokemon-twilight-masquerade",
-    "image_url": "https://images1.vinted.net/t/06_01cdd_14yYn7TEUKx3wiYq8MychBX8/f800/6a596105.jpeg?s=be9b0ebefd70e9e0f3d1c37fd50a8da5a6cb021e",
     "is_active": true
   },
   {
@@ -4760,13 +5040,6 @@
     "is_active": true
   },
   {
-    "item_name": "Dragonite [Holo] #149 Pokemon Scarlet & Violet 151",
-    "price": "18.0 PLN",
-    "url": "https://www.vinted.pl/items/11036474627-dragonite-holo-149-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/05_00e9d_TsZtSfGPo3mTHN4kzjWd3vQM/f800/6a2af268.jpeg?s=c831d91c2fe149aee7dc1956d9398fda07330561",
-    "is_active": true
-  },
-  {
     "item_name": "Psyduck [Energy] #39 Pokemon Ascended Heroes",
     "price": "14.0 PLN",
     "url": "https://www.vinted.pl/items/11036460436-psyduck-energy-39-pokemon-ascended-heroes",
@@ -4813,13 +5086,6 @@
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/11024375061-houndoom-34-pokemon-scarlet-violet",
     "image_url": "https://images1.vinted.net/t/06_00442_en5vfL6tJFp4GgQni8tB82f7/f800/782734a9.jpeg?s=b2b986c8ca47a9b106f2f1edd759908615490113",
-    "is_active": true
-  },
-  {
-    "item_name": "Riolu #71 Pokemon Crown Zenith",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/11024379410-riolu-71-pokemon-crown-zenith",
-    "image_url": "https://images1.vinted.net/t/04_00f30_6q5kKckUWbEzYNrpHDv7XpiG/f800/e31b7fde.jpeg?s=0d941171081ffca11b47e6f4ed70cd754870b1c4",
     "is_active": true
   },
   {
@@ -5117,24 +5383,10 @@
     "is_active": true
   },
   {
-    "item_name": "Natu [Reverse Holo] #25 Pokemon Paldean Fates",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/11022696967-natu-reverse-holo-25-pokemon-paldean-fates",
-    "image_url": "https://images1.vinted.net/t/04_00cdc_ZPERJnJyXtCFNFGLPDxTRBfG/f800/f8c31897.jpeg?s=e001802843e5d9dc9969ae70db3fffe74d9b9c0e",
-    "is_active": true
-  },
-  {
     "item_name": "Natu #32 Pokemon Go",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/11022692687-natu-32-pokemon-go",
     "image_url": "https://images1.vinted.net/t/01_026eb_yoU8pmD7axy3xqiLfbczgRio/f800/98592b5a.jpeg?s=2b5f3c4a6135a6b8575836b92ea295ce675a050c",
-    "is_active": true
-  },
-  {
-    "item_name": "Natu #25 Pokemon Paldean Fates",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/11022620752-natu-25-pokemon-paldean-fates",
-    "image_url": "https://images1.vinted.net/t/05_009e8_E6tEPQSoy18CiXip65DehAzd/f800/1022bd6c.jpeg?s=b4da01a806550a4afd09e4994ad86f46e4e3e269",
     "is_active": true
   },
   {
@@ -5145,24 +5397,10 @@
     "is_active": true
   },
   {
-    "item_name": "Murkrow #71 Pokemon Ultra Prism",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11022608569-murkrow-71-pokemon-ultra-prism",
-    "image_url": "https://images1.vinted.net/t/02_01db0_wF64cYS3mnMmzCvbtkUM8fU7/f800/f50678d7.jpeg?s=7bef7d6e69087e00afa48c5b83632853071bb78c",
-    "is_active": true
-  },
-  {
     "item_name": "Murkrow [Reverse Holo] #57 Pokemon Phantasmal Flames",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/11022604149-murkrow-reverse-holo-57-pokemon-phantasmal-flames",
     "image_url": "https://images1.vinted.net/t/02_01c46_B7kcA5dWAkf3Zkmh5cNQYmG2/f800/b4587d57.jpeg?s=525f17ef3ef26d78e248e7783ab2ea341391d5f2",
-    "is_active": true
-  },
-  {
-    "item_name": "Murkrow #131 Pokemon Paldea Evolved",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/11022595806-murkrow-131-pokemon-paldea-evolved",
-    "image_url": "https://images1.vinted.net/t/01_00bf4_MEyzYERPRivA7qYm7XfmrJbQ/f800/822a801f.jpeg?s=ba7dc06596146f9a83d888ace321c19c42d66f4d",
     "is_active": true
   },
   {
@@ -5394,20 +5632,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/11021211194-ionos-wattrel-reverse-holo-54-pokemon-journey-together",
     "image_url": "https://images1.vinted.net/t/05_02313_YBnVWS77QWEQaRtnevw64uHh/f800/454f36ff.jpeg?s=00e00d8a4d2984e640f5de4156d892659d1e06d6",
-    "is_active": true
-  },
-  {
-    "item_name": "Floragato [Reverse Holo] #17 Pokemon Journey Together",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/11021206399-floragato-reverse-holo-17-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/06_01f09_scMDEeosqFfJLL9ZUAz5jhXi/f800/83a3561d.jpeg?s=9be2e4d6b1d0e1c554b96d7406e1492ee2d8ccf6",
-    "is_active": true
-  },
-  {
-    "item_name": "Raichu #64 Pokemon Paldea Evolved",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/11021201829-raichu-64-pokemon-paldea-evolved",
-    "image_url": "https://images1.vinted.net/t/01_01fd4_BRcHMc6FfCnfmwrCr9rBUW8Z/f800/2d2a99e6.jpeg?s=c0adc80e9835387f726f93cdb2adcc4d10141b5d",
     "is_active": true
   },
   {
@@ -6125,13 +6349,6 @@
     "is_active": true
   },
   {
-    "item_name": "Meloetta #BW69 Pokemon Promo",
-    "price": "24.0 PLN",
-    "url": "https://www.vinted.pl/items/10901161267-meloetta-bw69-pokemon-promo",
-    "image_url": "https://images1.vinted.net/t/05_00749_FedQri3Q7gZfnJu45vbBXm18/f800/9d65c028.jpeg?s=00c54504a82ff4c73c9b8b66b30c22c667a6f1cb",
-    "is_active": true
-  },
-  {
     "item_name": "Meloetta #123 Pokemon Unified Minds",
     "price": "10.0 PLN",
     "url": "https://www.vinted.pl/items/10901157657-meloetta-123-pokemon-unified-minds",
@@ -6209,13 +6426,6 @@
     "is_active": true
   },
   {
-    "item_name": "Gothorita #56 Pokemon Dragons Exalted",
-    "price": "12.0 PLN",
-    "url": "https://www.vinted.pl/items/10901098302-gothorita-56-pokemon-dragons-exalted",
-    "image_url": "https://images1.vinted.net/t/01_00cd2_BuzoQ8Az8YcVY6JgVYWQf4YF/f800/72dacc84.jpeg?s=e44aa0fd88785a58c079890d0b32c55d90deacab",
-    "is_active": true
-  },
-  {
     "item_name": "Gothitelle [Reverse Holo] #57 Pokemon Dragons Exalted",
     "price": "26.0 PLN",
     "url": "https://www.vinted.pl/items/10901093732-gothitelle-reverse-holo-57-pokemon-dragons-exalted",
@@ -6230,13 +6440,6 @@
     "is_active": true
   },
   {
-    "item_name": "Gothita #32 Pokemon Fates Collide",
-    "price": "10.0 PLN",
-    "url": "https://www.vinted.pl/items/10901078192-gothita-32-pokemon-fates-collide",
-    "image_url": "https://images1.vinted.net/t/05_01020_NrPMfRSeoEoBWiezBRy84sSH/f800/a497e9fc.jpeg?s=70118fe3511e13a6fff7eb5c142cd53b8e7ff627",
-    "is_active": true
-  },
-  {
     "item_name": "Gothita #73 Pokemon Darkness Ablaze",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/10901075482-gothita-73-pokemon-darkness-ablaze",
@@ -6248,13 +6451,6 @@
     "price": "10.0 PLN",
     "url": "https://www.vinted.pl/items/10901070164-gothorita-74-pokemon-darkness-ablaze",
     "image_url": "https://images1.vinted.net/t/05_01fa4_DFm4GJeAwnxAQaYicSi8XAms/f800/8bff08ab.jpeg?s=bf2c68d76e5d230f14976f7508565ded81515fe7",
-    "is_active": true
-  },
-  {
-    "item_name": "Gothorita #71 Pokemon Legendary Treasures",
-    "price": "10.0 PLN",
-    "url": "https://www.vinted.pl/items/10901067777-gothorita-71-pokemon-legendary-treasures",
-    "image_url": "https://images1.vinted.net/t/05_02501_7zYvmmiPDkr6KVv4xptXfjDK/f800/38c85cfb.jpeg?s=4a0b98666dd4f1f5cbc2bc1dffe4e9ce154c4411",
     "is_active": true
   },
   {
@@ -6374,13 +6570,6 @@
     "price": "10.0 PLN",
     "url": "https://www.vinted.pl/items/10898651746-pikachu-49-pokemon-silver-tempest",
     "image_url": "https://images1.vinted.net/t/06_01a1b_6KkF33LBkPHoSuhRwCJzBoXA/f800/119ebe7f.jpeg?s=97dc0a4e8a61f03bde5fcd2f9b10b7ceeb57ee5b",
-    "is_active": true
-  },
-  {
-    "item_name": "Snorlax #109 Pokemon Crown Zenith",
-    "price": "32.0 PLN",
-    "url": "https://www.vinted.pl/items/10898643851-snorlax-109-pokemon-crown-zenith",
-    "image_url": "https://images1.vinted.net/t/04_01eef_JcArnU4RT89Lm1KM2zTwUsn6/f800/b9067318.jpeg?s=4ee7bc8d7aff106ee82815384268b0ec7176c551",
     "is_active": true
   },
   {
@@ -6888,13 +7077,6 @@
     "is_active": true
   },
   {
-    "item_name": "Noibat #111 Pokemon Japanese Battle Partners",
-    "price": "32.0 PLN",
-    "url": "https://www.vinted.pl/items/10860050816-noibat-111-pokemon-japanese-battle-partners",
-    "image_url": "https://images1.vinted.net/t/02_01317_r1cRsk1R9hpeuEudTyGWEd1z/f800/e5bc5953.jpeg?s=953a4c0a0eee458d97746103bdc46d215af68351",
-    "is_active": true
-  },
-  {
     "item_name": "Yanma #64 Pokemon Japanese Heat Wave Arena",
     "price": "28.0 PLN",
     "url": "https://www.vinted.pl/items/10860045714-yanma-64-pokemon-japanese-heat-wave-arena",
@@ -7385,13 +7567,6 @@
     "is_active": true
   },
   {
-    "item_name": "Snorlax V #66 Pokemon Japanese Shield",
-    "price": "95.0 PLN",
-    "url": "https://www.vinted.pl/items/10821288669-snorlax-v-66-pokemon-japanese-shield",
-    "image_url": "https://images1.vinted.net/t/03_0120a_dho4JMUxi7etiPrYBR2FezXZ/f800/2488e6e2.jpeg?s=213ec4b40827e6b50e46fe93c62b56960de8a627",
-    "is_active": true
-  },
-  {
     "item_name": "Hisuian Voltorb #173 Pokemon Japanese VSTAR Universe",
     "price": "26.0 PLN",
     "url": "https://www.vinted.pl/items/10821281469-hisuian-voltorb-173-pokemon-japanese-vstar-universe",
@@ -7452,48 +7627,6 @@
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/10819764093-bulbasaur-1-pokemon-mega-evolution",
     "image_url": "https://images1.vinted.net/t/01_01e78_ZVNYB7uQnJVA61dJbfdj7TmY/f800/c24b744d.jpeg?s=baf533591f8ba952ee532ca2da9a8f375b495b62",
-    "is_active": true
-  },
-  {
-    "item_name": "Piloswine [Reverse Holo] #24 Pokemon Phantasmal Flames",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/10819373021-piloswine-reverse-holo-24-pokemon-phantasmal-flames",
-    "image_url": "https://images1.vinted.net/t/06_00779_Puf1A1Ek1oqEzR7M6houLxRm/f800/654107c6.jpeg?s=6f511219bf743124e45f08730ab69108dbb21a99",
-    "is_active": true
-  },
-  {
-    "item_name": "Piloswine #24 Pokemon Phantasmal Flames",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/10819367209-piloswine-24-pokemon-phantasmal-flames",
-    "image_url": "https://images1.vinted.net/t/02_006de_rxL11CRi4UZN7wdHZvbcbYbz/f800/e0e6c68c.jpeg?s=8d9bee85e338012cf58ba6eb13898bced9b4b838",
-    "is_active": true
-  },
-  {
-    "item_name": "Piloswine #32 Pokemon Astral Radiance",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/10819361613-piloswine-32-pokemon-astral-radiance",
-    "image_url": "https://images1.vinted.net/t/06_00a66_ERradCKKn72nXWtwG6tnzNmi/f800/f649082e.jpeg?s=c22f04f943da3e40a6d80a31a4244f52db24a7ff",
-    "is_active": true
-  },
-  {
-    "item_name": "Piloswine [Reverse Holo] #78 Pokemon Journey Together",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/10819356429-piloswine-reverse-holo-78-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/01_00092_7UKuxFJ1zKH4fnfQxTz4ekNw/f800/47ac150a.jpeg?s=afc3c69360a59d1729b1e8c1d62ef5bb9e1eb583",
-    "is_active": true
-  },
-  {
-    "item_name": "Piloswine #78 Pokemon Journey Together",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/10819351256-piloswine-78-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/05_00fac_Nx3xNTe6NUHH2Sx36uvvFsrb/f800/24082fc0.jpeg?s=f45d8f6ba6cf81762c55e75ac30af549d48409de",
-    "is_active": true
-  },
-  {
-    "item_name": "Piloswine #20 Pokemon Crimson Invasion",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/10819345710-piloswine-20-pokemon-crimson-invasion",
-    "image_url": "https://images1.vinted.net/t/05_00dc8_UT4oagfe7Gk6R2nuLpDAJ38f/f800/8a16b273.jpeg?s=0fa464fa5981215205a934c13ee3cfc8c65a0220",
     "is_active": true
   },
   {
@@ -7826,13 +7959,6 @@
     "is_active": true
   },
   {
-    "item_name": "Energy Sticker #159 Pokemon Scarlet & Violet 151",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/10789119696-energy-sticker-159-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/02_01239_6CDZGYCJLRGaK8cb4skgy4NM/f800/7f49fa96.jpeg?s=a8249b46ba16d4ad4ce2b1af9b4a6f9bcf0c3317",
-    "is_active": true
-  },
-  {
     "item_name": "Bulbasaur [Reverse Holo] #1 Pokemon Scarlet & Violet 151",
     "price": "12.0 PLN",
     "url": "https://www.vinted.pl/items/10789116599-bulbasaur-reverse-holo-1-pokemon-scarlet-violet-151",
@@ -8078,13 +8204,6 @@
     "is_active": true
   },
   {
-    "item_name": "Meloetta [Holo] #18 Pokemon Korean Dream Shine Collection - 7",
-    "price": "15.0 PLN",
-    "url": "https://www.vinted.pl/items/10770386437-meloetta-holo-18-pokemon-korean-dream-shine-collection-7",
-    "image_url": "https://images1.vinted.net/t/06_00e5c_Phf368tEnX5CvYp7eeGzLPmu/f800/775e147c.jpeg?s=7dd6743f22bd75aa01cc37fc9d52cbdcce1e235c",
-    "is_active": true
-  },
-  {
     "item_name": "Meloetta [Holo] #18 Pokemon Korean Dream Shine Collection - 6",
     "price": "15.0 PLN",
     "url": "https://www.vinted.pl/items/10770383201-meloetta-holo-18-pokemon-korean-dream-shine-collection-6",
@@ -8243,13 +8362,6 @@
     "price": "10.0 PLN",
     "url": "https://www.vinted.pl/items/10769234252-drampa-15-pokemon-mcdonalds-2024",
     "image_url": "https://images1.vinted.net/t/01_01f2f_BU7VGfXsB7YLraYdHXhm6t39/f800/d272d359.jpeg?s=9bed275749ed290299a41db01791b2b22524be78",
-    "is_active": true
-  },
-  {
-    "item_name": "Team Rocket's Giovanni [Cosmos Holo] #174 Pokemon Destined Rivals",
-    "price": "15.0 PLN",
-    "url": "https://www.vinted.pl/items/10769184599-team-rockets-giovanni-cosmos-holo-174-pokemon-destined-rivals",
-    "image_url": "https://images1.vinted.net/t/06_00a30_T544uxd2CpAjDtcuvzbJ8mDD/f800/5cb13797.jpeg?s=1bd2b6332d8ab0f82765532e27143b89369dcf18",
     "is_active": true
   },
   {
@@ -9485,13 +9597,6 @@
     "is_active": true
   },
   {
-    "item_name": "Sprigatito [Reverse Holo] #16 Pokemon Journey Together",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/10732048077-sprigatito-reverse-holo-16-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/02_017e2_RyYgm9hU8RCtAvoYP2LbVZvv/f800/8aa8dbe3.jpeg?s=16ac13e6799c458a05dc6c84e5a2baf8d5c244eb",
-    "is_active": true
-  },
-  {
     "item_name": "Ledyba [Reverse Holo] #2 Pokemon Stellar Crown",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/10732045510-ledyba-reverse-holo-2-pokemon-stellar-crown",
@@ -10689,13 +10794,6 @@
     "is_active": true
   },
   {
-    "item_name": "Marnie's Impidimp [Reverse Holo] #134 Pokemon Destined Rivals",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/10596472830-marnies-impidimp-reverse-holo-134-pokemon-destined-rivals",
-    "image_url": "https://images1.vinted.net/t/05_01916_b86H1GYAHTxjL6h6gCYG5G7j/f800/abb83b77.jpeg?s=89c221587c382c65d81d0552fee2bc7eed6c6487",
-    "is_active": true
-  },
-  {
     "item_name": "Misty's Psyduck [Reverse Holo] #45 Pokemon Destined Rivals",
     "price": "12.0 PLN",
     "url": "https://www.vinted.pl/items/10596423503-mistys-psyduck-reverse-holo-45-pokemon-destined-rivals",
@@ -11333,13 +11431,6 @@
     "is_active": true
   },
   {
-    "item_name": "Mawile #100 Pokemon Battle Styles",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/10594534697-mawile-100-pokemon-battle-styles",
-    "image_url": "https://images1.vinted.net/t/06_006cc_21hMv8i2ntoh6rfmEp64V7af/f800/4b028f60.jpeg?s=4c0370c04abe2d7438444ebc00c1b7f08ebb3d20",
-    "is_active": true
-  },
-  {
     "item_name": "Magearna [Holo] #107 Pokemon Journey Together",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/10594530963-magearna-holo-107-pokemon-journey-together",
@@ -11967,13 +12058,6 @@
     "price": "75.0 PLN",
     "url": "https://www.vinted.pl/items/10566685914-flareon-vmax-1-pokemon-japanese-eevee-heroes-special",
     "image_url": "https://images1.vinted.net/t/06_025f9_wNbBh1WUiE9RQb3pWRs2uVPc/f800/6ca528f5.jpeg?s=099ac519a4382d341aaec587bdffb5944be1289c",
-    "is_active": true
-  },
-  {
-    "item_name": "Glaceon VMAX #25 Pokemon Japanese Eevee Heroes",
-    "price": "36.0 PLN",
-    "url": "https://www.vinted.pl/items/10566683008-glaceon-vmax-25-pokemon-japanese-eevee-heroes",
-    "image_url": "https://images1.vinted.net/t/05_01baf_DWQSFg9qZnqyxrea1bhboBkZ/f800/5f21aad0.jpeg?s=46495094dd7079cb19f6f2675da629a182e88f1a",
     "is_active": true
   },
   {
@@ -15372,13 +15456,6 @@
     "is_active": true
   },
   {
-    "item_name": "Snorlax Doll #175 Pokemon Paradox Rift",
-    "price": "9.0 PLN",
-    "url": "https://www.vinted.pl/items/10495358288-snorlax-doll-175-pokemon-paradox-rift",
-    "image_url": "https://images1.vinted.net/t/05_0115c_LjsVXng4G6TPRnQq7in7qns1/f800/ec45b020.jpeg?s=115de51f8ea1120995e9b7ebcca24109efedf4ea",
-    "is_active": true
-  },
-  {
     "item_name": "Roark [Reverse Holo] #173 Pokemon Paradox Rift",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/10495348816-roark-reverse-holo-173-pokemon-paradox-rift",
@@ -15390,13 +15467,6 @@
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/10495345855-roark-173-pokemon-paradox-rift",
     "image_url": "https://images1.vinted.net/t/06_01919_6X8rx5ZfHVLe6RuUUqct6hy4/f800/8791b756.jpeg?s=1949ea8bc21a853fe19b46db194f1ec7dea92fad",
-    "is_active": true
-  },
-  {
-    "item_name": "Rika [Reverse Holo] #172 Pokemon Paradox Rift",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/10495343010-rika-reverse-holo-172-pokemon-paradox-rift",
-    "image_url": "https://images1.vinted.net/t/02_018ad_CeJP1pvvJV68GaWxP58eht6h/f800/2d49df24.jpeg?s=0f49f5aedfc6b89b9bc753c777df950132ffc6de",
     "is_active": true
   },
   {
@@ -17906,13 +17976,6 @@
     "is_active": true
   },
   {
-    "item_name": "Floragato #14 Pokemon Paldea Evolved",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/10468329300-floragato-14-pokemon-paldea-evolved",
-    "image_url": "https://images1.vinted.net/t/06_0197d_tKqtHeud8ipCa1y8ohDtoM8d/f800/8452abab.jpeg?s=2b404f81a3fba5761cee0713b708090a3e15cdd3",
-    "is_active": true
-  },
-  {
     "item_name": "Swadloon [Reverse] #2 Pokemon White Flare",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/10468325053-swadloon-reverse-2-pokemon-white-flare",
@@ -19065,13 +19128,6 @@
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/10389817841-sizzlipede-29-pokemon-mega-evolution",
     "image_url": "https://images1.vinted.net/t/03_0081e_wwXaBxzg99dDX5QhMMpWnLz3/f800/053910b5.jpeg?s=78bab3a83c95df6720ed436378754c7ee82b1da6",
-    "is_active": true
-  },
-  {
-    "item_name": "Cinderace [Reverse Holo] #28 Pokemon Mega Evolution",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/10389813954-cinderace-reverse-holo-28-pokemon-mega-evolution",
-    "image_url": "https://images1.vinted.net/t/06_00406_4S1NHRy9EtBTkYJGA9br3K9V/f800/68ba286f.jpeg?s=7a01817d5af4141fca3209742d6aa927800501b6",
     "is_active": true
   },
   {
@@ -20433,13 +20489,6 @@
     "is_active": true
   },
   {
-    "item_name": "Uxie #78 Pokemon Surging Sparks",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/10320159475-uxie-78-pokemon-surging-sparks",
-    "image_url": "https://images1.vinted.net/t/06_00ee1_r5faQNjcAFigQymL7KkkDhZD/f800/54444411.jpeg?s=08ad705b65953dab545406c583bc5437e8f534b3",
-    "is_active": true
-  },
-  {
     "item_name": "Sandshrew #97 Pokemon Twilight Masquerade",
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/10320140863-sandshrew-97-pokemon-twilight-masquerade",
@@ -20857,13 +20906,6 @@
     "price": "10.0 PLN",
     "url": "https://www.vinted.pl/items/10298715856-trubbish-poke-ball-59-pokemon-white-flare",
     "image_url": "https://images1.vinted.net/t/06_00ede_oz4SVkSYHJrCuFdAA2MC1Jn8/f800/c7beb18c.jpeg?s=92caab1e942e79512c32a58425c540e34d749dde",
-    "is_active": true
-  },
-  {
-    "item_name": "Clefable #79 Pokemon Twilight Masquerade",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/10298286528-clefable-79-pokemon-twilight-masquerade",
-    "image_url": "https://images1.vinted.net/t/06_00d79_xCdZi8chvV9RASh4mtDaqPBs/f800/d5a483ee.jpeg?s=3922de97406b027d59d676ae6f74108269f2869d",
     "is_active": true
   },
   {
@@ -21994,13 +22036,6 @@
     "is_active": true
   },
   {
-    "item_name": "Victini [Holo] #12 Pokemon Black Bolt",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/10127697945-victini-holo-12-pokemon-black-bolt",
-    "image_url": "https://images1.vinted.net/t/06_00837_CfNumP7jVBb4AQMF4MWxq2n7/f800/d52ce01d.jpeg?s=3331f527dfa23ba371c1277eb6b8c8f10e59b075",
-    "is_active": true
-  },
-  {
     "item_name": "Amoonguss [Reverse] #11 Pokemon Black Bolt",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/10127693483-amoonguss-reverse-11-pokemon-black-bolt",
@@ -22946,13 +22981,6 @@
     "is_active": true
   },
   {
-    "item_name": "Charmander #11 Pokemon Phantasmal Flames",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/10048453052-charmander-11-pokemon-phantasmal-flames",
-    "image_url": "https://images1.vinted.net/t/02_0221b_tzXVq6HV5XhZpN8Ud9XDmYJz/f800/45c4edff.jpeg?s=d01b3cb6ba5c562192e7251354734c339629d866",
-    "is_active": true
-  },
-  {
     "item_name": "Lokix [Reverse Holo] #10 Pokemon Phantasmal Flames",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/10048447610-lokix-reverse-holo-10-pokemon-phantasmal-flames",
@@ -23247,24 +23275,10 @@
     "is_active": true
   },
   {
-    "item_name": "Pincurchin #56 Pokemon Crown Zenith",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/10015549528-pincurchin-56-pokemon-crown-zenith",
-    "image_url": "https://images1.vinted.net/t/06_0057c_9LJuHLPfXsY366pxvXSkb782/f800/48a995a9.jpeg?s=ba54d232f433d47b8c0f1b8252339422be9b5d6e",
-    "is_active": true
-  },
-  {
     "item_name": "Lillie #147 Pokemon Sun & Moon - j. niemiecki",
     "price": "180.0 PLN",
     "url": "https://www.vinted.pl/items/10015421655-lillie-147-pokemon-sun-moon-j-niemiecki",
     "image_url": "https://images1.vinted.net/t/02_02258_LRSSYp7hLdCaTKF7PwURvGFA/f800/dd8f1feb.jpeg?s=6ff4259e97807f086c91748951ba62a04cd3ec20",
-    "is_active": true
-  },
-  {
-    "item_name": "Snorlax [Holo] #55 Pokemon Go",
-    "price": "12.0 PLN",
-    "url": "https://www.vinted.pl/items/10014918128-snorlax-holo-55-pokemon-go",
-    "image_url": "https://images1.vinted.net/t/01_01b78_XuTtr82aGvU8T6rNqsESVnhU/f800/e1603372.jpeg?s=72db6e3a4f71f3a207679dac675412bcfde9b3ae",
     "is_active": true
   },
   {
@@ -23321,20 +23335,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/9996889808-sprigatito-reverse-holo-13-pokemon-scarlet-violet",
     "image_url": "https://images1.vinted.net/t/01_0005d_Aoh1UuDmCTytbksQ3CKCHk8t/f800/1118280a.jpeg?s=fffbefed34af170dd5cdac8af8b51da3535e5965",
-    "is_active": true
-  },
-  {
-    "item_name": "Sprigatito #13 Pokemon Paldea Evolved",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/9996884343-sprigatito-13-pokemon-paldea-evolved",
-    "image_url": "https://images1.vinted.net/t/02_00c57_CMdR5D21jpLByji6gBVt3UnR/f800/eb9bd6ea.jpeg?s=e1ba9549e173cda15321196b6a1f2f7c5ff5b7b0",
-    "is_active": true
-  },
-  {
-    "item_name": "Sprigatito [Reverse Holo] #12 Pokemon Paldea Evolved",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/9996881174-sprigatito-reverse-holo-12-pokemon-paldea-evolved",
-    "image_url": "https://images1.vinted.net/t/03_01e70_H7BpQfCoJsqNMATY15WBQwC8/f800/4164d4d9.jpeg?s=ae9d66efaf8c92f9a5d33375a0bb399b6cd29ca9",
     "is_active": true
   },
   {
@@ -24325,13 +24325,6 @@
     "is_active": true
   },
   {
-    "item_name": "Kangaskhan [Reverse Holo] #165 Pokemon Obsidian Flames",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/9870387707-kangaskhan-reverse-holo-165-pokemon-obsidian-flames",
-    "image_url": "https://images1.vinted.net/t/01_00a4e_5DdTM5f4JDBR5mXG3XKZCj12/f800/6c9edb33.jpeg?s=b0376e61d51667a1293c1318b394909d6d801384",
-    "is_active": true
-  },
-  {
     "item_name": "Litleo [Reverse Holo] #14 Pokemon Chaos Rising",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/9870373318-litleo-reverse-holo-14-pokemon-chaos-rising",
@@ -25113,13 +25106,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/9830483635-gholdengo-holo-67-pokemon-paldean-fates",
     "image_url": "https://images1.vinted.net/t/05_012b9_qxnExqDCo8eNCMsf3StvcL8p/f800/da3fdf65.jpeg?s=ee2db04fd6f7934261709f251b66d23da1765e52",
-    "is_active": true
-  },
-  {
-    "item_name": "Sprigatito #13 Pokemon Scarlet & Violet",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/9830443033-sprigatito-13-pokemon-scarlet-violet",
-    "image_url": "https://images1.vinted.net/t/05_011c3_83LqbZYh8Ppv6i3giX5aUGe6/f800/1afc5585.jpeg?s=7e92c546489084d662197476f8bba2d2862e035e",
     "is_active": true
   },
   {
@@ -27916,13 +27902,6 @@
     "is_active": true
   },
   {
-    "item_name": "N's Reshiram #167 Pokemon Journey Together",
-    "price": "110.07 PLN",
-    "url": "https://www.vinted.pl/items/9742692342-ns-reshiram-167-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/01_008f9_LU5DhoARUjaVsvKFMFRBxiS5/f800/91b56e50.jpeg?s=22de7b95681d083c8f20f89b2a33d7fa574c7e46",
-    "is_active": true
-  },
-  {
     "item_name": "Espeon Ex #211 Pokemon Japanese Terastal Festival",
     "price": "360.13 PLN",
     "url": "https://www.vinted.pl/items/9742645886-espeon-ex-211-pokemon-japanese-terastal-festival",
@@ -28431,13 +28410,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/9717899908-meowscarada-holo-15-pokemon-scarlet-violet",
     "image_url": "https://images1.vinted.net/t/05_01917_ovjJfqkwTN4Nr75CriYgwNfq/f800/31de1985.jpeg?s=432def0d8c14e555e848fb1dbdcaf2ba69bc82c1",
-    "is_active": true
-  },
-  {
-    "item_name": "Floragato #14 Pokemon Scarlet & Violet",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/9717895554-floragato-14-pokemon-scarlet-violet",
-    "image_url": "https://images1.vinted.net/t/02_00f93_36kFQFcCDS8JXnypsFcjv54W/f800/3ce615cf.jpeg?s=15bd26ca46d111ef79da83ec40afe519f14f1390",
     "is_active": true
   },
   {
@@ -29502,13 +29474,6 @@
     "price": "26.0 PLN",
     "url": "https://www.vinted.pl/items/9686987142-clampearl-102-pokemon-japanese-glory-of-team-rocket",
     "image_url": "https://images1.vinted.net/t/02_01082_Xk2x6gd4afYjja5WPxd75hPs/f800/7398de09.jpeg?s=e641be0169c69e17e051dc325faaf8be01c32de2",
-    "is_active": true
-  },
-  {
-    "item_name": "Snorlax ex #94 Pokemon Japanese Starter Deck Generations",
-    "price": "18.0 PLN",
-    "url": "https://www.vinted.pl/items/9686922040-snorlax-ex-94-pokemon-japanese-starter-deck-generations",
-    "image_url": "https://images1.vinted.net/t/05_01bdb_bWCNM9nGLHAJJZJRTjcbUCoL/f800/01ed9540.jpeg?s=f07c2fe737d90ecd0582ac5a74d33d578281e5af",
     "is_active": true
   },
   {
@@ -32081,13 +32046,6 @@
     "is_active": true
   },
   {
-    "item_name": "Budew [Prize Pack Cosmos Holo] #4 Pokemon Prismatic Evolutions - Swirl",
-    "price": "22.0 PLN",
-    "url": "https://www.vinted.pl/items/9650556332-budew-prize-pack-cosmos-holo-4-pokemon-prismatic-evolutions-swirl",
-    "image_url": "https://images1.vinted.net/t/01_00b13_4HRrcM5hfeyYGCiT1xd1kvVP/f800/ec864ced.jpeg?s=51a683740cd9b60de8b5cc832b28128112bb6b0d",
-    "is_active": true
-  },
-  {
     "item_name": "Noctowl [Prize Pack Cosmo Holo] #115 Pokemon Stellar Crown",
     "price": "18.0 PLN",
     "url": "https://www.vinted.pl/items/9650545950-noctowl-prize-pack-cosmo-holo-115-pokemon-stellar-crown",
@@ -32582,13 +32540,6 @@
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/9622534780-vespiquen-5-pokemon-plasma-storm",
     "image_url": "https://images1.vinted.net/t/06_02243_BUtCHHnihCTnPi3USFZtcMtc/f800/d0dd6ca8.jpeg?s=80ec9016399a06056f19b130668be4446238ba45",
-    "is_active": true
-  },
-  {
-    "item_name": "Alcremie [Reverse Holo] #65 Pokemon Stellar Crown",
-    "price": "10.0 PLN",
-    "url": "https://www.vinted.pl/items/9622504544-alcremie-reverse-holo-65-pokemon-stellar-crown",
-    "image_url": "https://images1.vinted.net/t/06_0267c_jvSWsjy876oNZLoAQFuZLwvq/f800/2cab8d22.jpeg?s=daa45555cd3caad68d912c4f593b99f4585b2cd5",
     "is_active": true
   },
   {
@@ -38276,13 +38227,6 @@
     "is_active": true
   },
   {
-    "item_name": "Tentacool #60 Pokemon Team Up",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/9500995943-tentacool-60-pokemon-team-up",
-    "image_url": "https://images1.vinted.net/t/04_00441_mkyqGr6zLM18vJN5FF3W13Xc/f800/09855b20.jpeg?s=a38ae5dc218b62ec53fd756a99cffff3ff6ad59d",
-    "is_active": true
-  },
-  {
     "item_name": "Cosmog #69 Pokemon Team Up",
     "price": "9.0 PLN",
     "url": "https://www.vinted.pl/items/9500993159-cosmog-69-pokemon-team-up",
@@ -39067,24 +39011,10 @@
     "is_active": true
   },
   {
-    "item_name": "Whirlipede #116 Pokemon Twilight Masquerade",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/9443735005-whirlipede-116-pokemon-twilight-masquerade",
-    "image_url": "https://images1.vinted.net/t/02_01478_Q6rzdWceuabKX4fesJKKxwwt/f800/943b6c19.jpeg?s=5f202e3c54ef32691514831b828393b7db015301",
-    "is_active": true
-  },
-  {
     "item_name": "Venipede [Reverse Holo] #115 Pokemon Twilight Masquerade",
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/9443732185-venipede-reverse-holo-115-pokemon-twilight-masquerade",
     "image_url": "https://images1.vinted.net/t/06_021c7_eyT8koaVUF29zDW8df15FuJZ/f800/49edfc50.jpeg?s=cba4efff4c2cb9502442c188c61d8c3ec5242854",
-    "is_active": true
-  },
-  {
-    "item_name": "Venipede #115 Pokemon Twilight Masquerade",
-    "price": "6.0 PLN",
-    "url": "https://www.vinted.pl/items/9443729330-venipede-115-pokemon-twilight-masquerade",
-    "image_url": "https://images1.vinted.net/t/02_01ece_FXjNi4oaPwridsXgvCSNnwdq/f800/637e8c87.jpeg?s=8e2240d1a3c61699cfcb42e6aa4ad9984b4c46e0",
     "is_active": true
   },
   {
@@ -39631,13 +39561,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/9416115524-phione-reverse-holo-55-pokemon-twilight-masquerade",
     "image_url": "https://images1.vinted.net/t/06_021b2_FFuaPnFb9UMeDq7JN6SveD9h/f800/b7bc5754.jpeg?s=ef863608d0b07e1e8d848b37f32c100fe97409f1",
-    "is_active": true
-  },
-  {
-    "item_name": "Glaceon #54 Pokemon Twilight Masquerade",
-    "price": "12.0 PLN",
-    "url": "https://www.vinted.pl/items/9416107503-glaceon-54-pokemon-twilight-masquerade",
-    "image_url": "https://images1.vinted.net/t/06_0157c_NvSrVbqmkTN2NuFyrcvDjcpm/f800/3f952e71.jpeg?s=ce5189539ea98381e098cb1faa0ec42753f321dc",
     "is_active": true
   },
   {
@@ -46851,13 +46774,6 @@
     "is_active": true
   },
   {
-    "item_name": "Enamorus V #TG18 Pokemon Lost Origin",
-    "price": "46.0 PLN",
-    "url": "https://www.vinted.pl/items/9227206808-enamorus-v-tg18-pokemon-lost-origin",
-    "image_url": "https://images1.vinted.net/t/05_00605_wqQGr7gSF4MahuZsq87Y9vQt/f800/7481a8de.jpeg?s=a165aa2a1604e914f29025d633058f3692e78fa6",
-    "is_active": true
-  },
-  {
     "item_name": "Scorbunny #26 Pokemon Chilling Reign",
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/9227049141-scorbunny-26-pokemon-chilling-reign",
@@ -48006,13 +47922,6 @@
     "is_active": true
   },
   {
-    "item_name": "Wingull [Reverse Holo] #38 Pokemon Journey Together",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/9202248581-wingull-reverse-holo-38-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/05_01390_gVQEyeAtkQceZoxjoYvftqWF/f800/8c251fbf.jpeg?s=7da92d7937a2c45cb36cbbdd6432a9796c74c7a7",
-    "is_active": true
-  },
-  {
     "item_name": "Wingull #38 Pokemon Journey Together",
     "price": "4.0 PLN",
     "url": "https://www.vinted.pl/items/9202246159-wingull-38-pokemon-journey-together",
@@ -48391,13 +48300,6 @@
     "is_active": true
   },
   {
-    "item_name": "Pokemon Japanese Card Non-Holo Trainer Sabrina'sPsychic Control",
-    "price": "65.0 PLN",
-    "url": "https://www.vinted.pl/items/9177432115-pokemon-japanese-card-non-holo-trainer-sabrinaspsychic-control",
-    "image_url": "https://images1.vinted.net/t/05_00825_8nX6i9cmLiby4ZNVhJi2iY4b/f800/a288b84b.jpeg?s=875ec9e436c3a0e5434b4a4a405619a62f651a18",
-    "is_active": true
-  },
-  {
     "item_name": "Shuppet #67 Pokemon Vivid Voltage",
     "price": "5.0 PLN",
     "url": "https://www.vinted.pl/items/9176385745-shuppet-67-pokemon-vivid-voltage",
@@ -48437,13 +48339,6 @@
     "price": "4.0 PLN",
     "url": "https://www.vinted.pl/items/9157876698-paras-4-pokemon-journey-together",
     "image_url": "https://images1.vinted.net/t/04_00002_PdjCinCQShatbgAUKw3qEAyD/f800/9afe1ca2.jpeg?s=755139eeb6242c5d39200de1fa676268978eb809",
-    "is_active": true
-  },
-  {
-    "item_name": "Butterfree #3 Pokemon Journey Together",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/9157875102-butterfree-3-pokemon-journey-together",
-    "image_url": "https://images1.vinted.net/t/05_00ade_L5MK7P25DtohwpJj4AV2vWm7/f800/3ac909d2.jpeg?s=e91e62d84db61707ac4ad73a14bc03f6ad46f9dd",
     "is_active": true
   },
   {
@@ -50624,13 +50519,6 @@
     "is_active": true
   },
   {
-    "item_name": "Glaceon [Reverse] #25 Pokemon Prismatic Evolutions",
-    "price": "14.0 PLN",
-    "url": "https://www.vinted.pl/items/9141876852-glaceon-reverse-25-pokemon-prismatic-evolutions",
-    "image_url": "https://images1.vinted.net/t/06_0029a_zAE3hZg9F3moQ8mywmBTVxue/f800/c0501f81.jpeg?s=6fc7e88fd0733a692fdaf71317ec18b382ac4ea9",
-    "is_active": true
-  },
-  {
     "item_name": "Suicune [Reverse] #24 Pokemon Prismatic Evolutions",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/9141870537-suicune-reverse-24-pokemon-prismatic-evolutions",
@@ -51468,20 +51356,6 @@
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/9079863724-cobalion-holo-114-pokemon-chilling-reign",
     "image_url": "https://images1.vinted.net/t/06_025cd_xtsAWnCoKJUEkv8MkvAdvqEA/f800/265c3b9f.jpeg?s=8aa627cc0a270857e175e8fc2d7be2576e46c951",
-    "is_active": true
-  },
-  {
-    "item_name": "Venipede #105 Pokemon Chilling Reign",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/9079856058-venipede-105-pokemon-chilling-reign",
-    "image_url": "https://images1.vinted.net/t/05_02038_VrNLJRdBhvDV5F3KgKzBSmmk/f800/d0d1b11f.jpeg?s=c293bacd833d6870fd2afd00387afecd49cedd07",
-    "is_active": true
-  },
-  {
-    "item_name": "Whirlipede #106 Pokemon Chilling Reign",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/9079852017-whirlipede-106-pokemon-chilling-reign",
-    "image_url": "https://images1.vinted.net/t/06_01cf6_wfniG2EzSDQo3pudgifCwZDU/f800/c52d37f6.jpeg?s=78c58ae1e1cf771c15c8e9572fbe1459421c216f",
     "is_active": true
   },
   {
@@ -53018,13 +52892,6 @@
     "is_active": true
   },
   {
-    "item_name": "Sprigatito [Holo] #1 Pokemon McDonalds 2023",
-    "price": "24.0 PLN",
-    "url": "https://www.vinted.pl/items/8981243472-sprigatito-holo-1-pokemon-mcdonalds-2023",
-    "image_url": "https://images1.vinted.net/t/05_01914_r5kcVqX33tPgV61taMwTi9P6/f800/5242fa3b.jpeg?s=ba9a988ec3c9c8232e0ececbccf7475f20cb472d",
-    "is_active": true
-  },
-  {
     "item_name": "Treecko #3 Pokemon McDonalds 2021",
     "price": "20.0 PLN",
     "url": "https://www.vinted.pl/items/8981233594-treecko-3-pokemon-mcdonalds-2021",
@@ -54075,13 +53942,6 @@
     "is_active": true
   },
   {
-    "item_name": "Tentacool #72 Pokemon Scarlet & Violet 151",
-    "price": "5.0 PLN",
-    "url": "https://www.vinted.pl/items/8769687711-tentacool-72-pokemon-scarlet-violet-151",
-    "image_url": "https://images1.vinted.net/t/05_01bc9_VmSj4LXFqctqQdkS5nw8J9Yc/f800/58a6f29d.jpeg?s=5c7c2ff737568f59a28af79fa481e348ad080068",
-    "is_active": true
-  },
-  {
     "item_name": "Poliwrath #62 Pokemon Scarlet & Violet 151",
     "price": "6.0 PLN",
     "url": "https://www.vinted.pl/items/8769661826-poliwrath-62-pokemon-scarlet-violet-151",
@@ -54562,13 +54422,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/8750352783-mareanie-39-pokemon-guardians-rising",
     "image_url": "https://images1.vinted.net/t/03_01161_Z531CsZjBpu4dELsp75ZPNbU/f800/886e777b.jpeg?s=ef927ccbf627e37fbbe8c73eac4bc12b81b919bc",
-    "is_active": true
-  },
-  {
-    "item_name": "Tentacool #23 Pokemon Guardians Rising",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/8750343392-tentacool-23-pokemon-guardians-rising",
-    "image_url": "https://images1.vinted.net/t/05_00da9_8DBziuiDUJP29xEtft7m2ter/f800/65c92d3c.jpeg?s=f97da334102455e6218a040ba13d6a1c2063b339",
     "is_active": true
   },
   {
@@ -55388,13 +55241,6 @@
     "price": "6.0 PLN",
     "url": "https://www.vinted.pl/items/8703701370-simisage-13-pokemon-burning-shadows",
     "image_url": "https://images1.vinted.net/t/05_0077c_A6SwczsCRTm15b9iRSdkG1Sp/f800/6ab78fbc.jpeg?s=514c8c99bc08422904bf71bb8ea4eafbf60edbf3",
-    "is_active": true
-  },
-  {
-    "item_name": "Noibat [Master Ball] #90 Pokemon Prismatic Evolutions",
-    "price": "16.0 PLN",
-    "url": "https://www.vinted.pl/items/8698058040-noibat-master-ball-90-pokemon-prismatic-evolutions",
-    "image_url": "https://images1.vinted.net/t/05_0235e_GGoMjvVzwm31h2N5WN3GT11y/f800/e1d05163.jpeg?s=081f780a47c2fbd815dadf936aab35b0ca904e47",
     "is_active": true
   },
   {
@@ -56931,13 +56777,6 @@
     "is_active": true
   },
   {
-    "item_name": "Floette [Reverse Holo] #85 Pokemon Forbidden Light",
-    "price": "13.0 PLN",
-    "url": "https://www.vinted.pl/items/8672666028-floette-reverse-holo-85-pokemon-forbidden-light",
-    "image_url": "https://images1.vinted.net/t/06_00ab5_no14o1tokM3DcxPsKNKDvxLQ/f800/8e026b1b.jpeg?s=7b2518a136ef8a9fd7f59095076a95480b616f6b",
-    "is_active": true
-  },
-  {
     "item_name": "Misdreavus Pokemon Japanese Space-Time",
     "price": "18.0 PLN",
     "url": "https://www.vinted.pl/items/8672664578-misdreavus-pokemon-japanese-space-time",
@@ -57068,13 +56907,6 @@
     "price": "25.0 PLN",
     "url": "https://www.vinted.pl/items/8588291382-comfey-187-pokemon-japanese-vstar-universe",
     "image_url": "https://images1.vinted.net/t/03_00cb5_fY2kiTMfE3WxwaX9it2uCmxh/f800/a75d13ad.jpeg?s=bc152a8b0b2ff8f1b8e051f45738d1e6d7fd2f28",
-    "is_active": true
-  },
-  {
-    "item_name": "Wellspring Mask Ogerpon Ex #194 Pokemon Twilight Masquerade",
-    "price": "28.0 PLN",
-    "url": "https://www.vinted.pl/items/8528017648-wellspring-mask-ogerpon-ex-194-pokemon-twilight-masquerade",
-    "image_url": "https://images1.vinted.net/t/06_01df7_UKJvgwnbNarB9HDGgxEsbsjN/f800/a9240d39.jpeg?s=86f74212235168f15c7c8931b83ae35cb25d4bcb",
     "is_active": true
   },
   {
@@ -57243,13 +57075,6 @@
     "price": "80.0 PLN",
     "url": "https://www.vinted.pl/items/8327371490-snorlax-gx-1sm-p-pokemon-japanese-promo",
     "image_url": "https://images1.vinted.net/t/01_001bc_zStBhRGQWgVFdKDrBZRnvHYW/f800/eafcc6d7.jpeg?s=85b4c0d1b3d58d0d9a806ff005f86f88b7c9fe85",
-    "is_active": true
-  },
-  {
-    "item_name": "Snorlax V #45 Pokemon Japanese Shield",
-    "price": "58.0 PLN",
-    "url": "https://www.vinted.pl/items/8327354040-snorlax-v-45-pokemon-japanese-shield",
-    "image_url": "https://images1.vinted.net/t/06_0183f_mX4p4o4eoYB3tCcNaUHuJs46/f800/7b2274ac.jpeg?s=0270f6da13344f2294492b4e50020d156eb1c27a",
     "is_active": true
   },
   {
@@ -57439,13 +57264,6 @@
     "price": "9.0 PLN",
     "url": "https://www.vinted.pl/items/8202718600-lombre-33-pokemon-deoxys",
     "image_url": "https://images1.vinted.net/t/04_00bac_b66PrVDSeNNsw9J1a591d7qp/f800/8d5c44ba.jpeg?s=c5dbee0f563755db6c94dfaaf74d6f2895beec4b",
-    "is_active": true
-  },
-  {
-    "item_name": "Barboach #54 Pokemon Deoxys",
-    "price": "9.0 PLN",
-    "url": "https://www.vinted.pl/items/8202714866-barboach-54-pokemon-deoxys",
-    "image_url": "https://images1.vinted.net/t/05_006f7_gfzfx6B2jix7pgS2cCxcq9Fm/f800/3314397f.jpeg?s=0281a9e077e47348f532240d0531b1d0d57f83f3",
     "is_active": true
   },
   {
@@ -57778,13 +57596,6 @@
     "is_active": true
   },
   {
-    "item_name": "Seel #125 Pokemon Supreme Victors",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/8192572984-seel-125-pokemon-supreme-victors",
-    "image_url": "https://images1.vinted.net/t/01_0059e_bQcJkYmExTTVoPvsQynuCUa8/f800/77fa3e66.jpeg?s=9e581a7a399defd1ead771284283c4547e350d1e",
-    "is_active": true
-  },
-  {
     "item_name": "Surskit #130 Pokemon Supreme Victors",
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/8192566637-surskit-130-pokemon-supreme-victors",
@@ -57817,13 +57628,6 @@
     "price": "9.0 PLN",
     "url": "https://www.vinted.pl/items/8192545306-cherubi-96-pokemon-supreme-victors",
     "image_url": "https://images1.vinted.net/t/01_02114_77nyLnCdB6iaFD5rwwA423du/f800/a0ecd1d9.jpeg?s=dd2a333314622d099850c6fdeaca4508d8ec24d2",
-    "is_active": true
-  },
-  {
-    "item_name": "Butterfree FB #17 Pokemon Supreme Victors",
-    "price": "35.0 PLN",
-    "url": "https://www.vinted.pl/items/8192542086-butterfree-fb-17-pokemon-supreme-victors",
-    "image_url": "https://images1.vinted.net/t/04_025b3_VAQNX7tM9GgdSW1qL3sh7ZfC/f800/77cfb4ef.jpeg?s=0c79cff1b1e2a0be99f30261cbbe12981c0930c7",
     "is_active": true
   },
   {
@@ -58286,13 +58090,6 @@
     "price": "7.0 PLN",
     "url": "https://www.vinted.pl/items/7990737264-hoothoot-59-pokemon-unseen-forces",
     "image_url": "https://images1.vinted.net/t/06_004a9_Gzrjj5J92ozYawtgDcZinNX1/f800/81293017.jpeg?s=2db479150d50fa835008a8580e5739913d18325d",
-    "is_active": true
-  },
-  {
-    "item_name": "Seel #78 Pokemon Fire Red & Leaf Green",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/7990515096-seel-78-pokemon-fire-red-leaf-green",
-    "image_url": "https://images1.vinted.net/t/06_01e9d_qiyz5xKtionJt4UhAB3WDjZB/f800/9e5a43f0.jpeg?s=fa5cef610a60a73efa76778b886f379d3b3f1ca6",
     "is_active": true
   },
   {
@@ -60697,13 +60494,6 @@
     "is_active": true
   },
   {
-    "item_name": "Professor's Reaserch #248 Pokemon Japanese VSTAR Universe",
-    "price": "23.0 PLN",
-    "url": "https://www.vinted.pl/items/7878111227-professors-reaserch-248-pokemon-japanese-vstar-universe",
-    "image_url": "https://images1.vinted.net/t/01_01535_q22edFPUWhZyU8ckhMD7aJKu/f800/c3bd1852.jpeg?s=7c5249da0912cff7667335a8a86d0440e28c0fe6",
-    "is_active": true
-  },
-  {
     "item_name": "Roxanne #242 Pokemon Japanese VSTAR Universe",
     "price": "75.0 PLN",
     "url": "https://www.vinted.pl/items/7878102551-roxanne-242-pokemon-japanese-vstar-universe",
@@ -61992,13 +61782,6 @@
     "is_active": true
   },
   {
-    "item_name": "Cheren #91 Pokemon Dark Explorers",
-    "price": "7.0 PLN",
-    "url": "https://www.vinted.pl/items/7876475659-cheren-91-pokemon-dark-explorers",
-    "image_url": "https://images1.vinted.net/t/05_01796_5mxTmGu1aFKvkSjmdP5gFGRX/f800/1f59b7b2.jpeg?s=81f3e6a29bf813e464c52e66c619d1fc997a6ff9",
-    "is_active": true
-  },
-  {
     "item_name": "Chatot [Reverse Holo] #85 Pokemon Dark Explorers",
     "price": "17.0 PLN",
     "url": "https://www.vinted.pl/items/7876457799-chatot-reverse-holo-85-pokemon-dark-explorers",
@@ -63270,20 +63053,6 @@
     "price": "8.0 PLN",
     "url": "https://www.vinted.pl/items/7867083323-makuhita-82-pokemon-boundaries-crossed",
     "image_url": "https://images1.vinted.net/t/06_01db5_DV3YH4VonNY8ZHoucrVBjsfy/f800/06d8a46d.jpeg?s=f2d5e8ddae10d5c1d0f56ca6994183a640adc9d5",
-    "is_active": true
-  },
-  {
-    "item_name": "Whirlipede #73 Pokemon Boundaries Crossed",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/7867055038-whirlipede-73-pokemon-boundaries-crossed",
-    "image_url": "https://images1.vinted.net/t/06_01ca1_r9cE5NAeKSxjGzR4ajzZEbyN/f800/e4046fba.jpeg?s=9bf419735b9b24b581920412d15fbd933970862e",
-    "is_active": true
-  },
-  {
-    "item_name": "Venipede #72 Pokemon Boundaries Crossed",
-    "price": "8.0 PLN",
-    "url": "https://www.vinted.pl/items/7867049984-venipede-72-pokemon-boundaries-crossed",
-    "image_url": "https://images1.vinted.net/t/05_004ca_rwS7AZN6yeRsezLoJE6DHsQs/f800/8283d37c.jpeg?s=8a4611f9588b6bc228bf939d59edfcfc2b617028",
     "is_active": true
   },
   {
